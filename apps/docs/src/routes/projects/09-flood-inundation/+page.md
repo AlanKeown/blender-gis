@@ -10,7 +10,7 @@ title: 09 Flood inundation animation
 | **Status**                  | Planned                                                                                               |
 | **Data**                    | DEM; modelled flood depth or level rasters per time step or AEP (or simple bathtub levels for a demo) |
 | **Tools**                   | QGIS / GDAL, Blender (displacement, volumetric water material)                                        |
-| **Suggested code location** | `projects/09-flood-inundation/`                                                                       |
+| **Suggested code location** | `pipeline/projects/09-flood-inundation/`                                                              |
 
 ## Goal
 

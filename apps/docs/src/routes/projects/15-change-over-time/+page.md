@@ -10,7 +10,7 @@ title: 15 Change over time
 | **Status**                  | Planned                                                                                         |
 | **Data**                    | Dated layers: fire progression polygons, urban footprints by year, shoreline or glacier extents |
 | **Tools**                   | QGIS, Blender                                                                                   |
-| **Suggested code location** | `projects/15-change-over-time/`                                                                 |
+| **Suggested code location** | `pipeline/projects/15-change-over-time/`                                                        |
 
 ## Goal
 

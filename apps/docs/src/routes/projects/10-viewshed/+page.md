@@ -10,7 +10,7 @@ title: '10 Viewshed: analysis vs experience'
 | **Status**                  | Planned                                             |
 | **Data**                    | DEM (+ surface model if available); observer points |
 | **Tools**                   | QGIS Visibility / gdal_viewshed, Blender            |
-| **Suggested code location** | `projects/10-viewshed/`                             |
+| **Suggested code location** | `pipeline/projects/10-viewshed/`                    |
 
 ## Goal
 

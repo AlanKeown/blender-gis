@@ -10,7 +10,7 @@ title: 02 Terrain diorama with cut-away
 | **Status**                  | Planned                                                                                          |
 | **Data**                    | DEM + orthophoto at matching extent; optional geology polygons or borehole-derived strata depths |
 | **Tools**                   | QGIS, Blender (Geometry Nodes, Cycles), BlenderGIS                                               |
-| **Suggested code location** | `projects/02-terrain-diorama/`                                                                   |
+| **Suggested code location** | `pipeline/projects/02-terrain-diorama/`                                                          |
 
 ## Goal
 

@@ -10,7 +10,7 @@ title: 17 Publishing 3D to the web
 | **Status**                  | Planned                                                                                            |
 | **Data**                    | The project 02 diorama or project 05 city                                                          |
 | **Tools**                   | Blender glTF exporter (Draco/meshopt compression), `<model-viewer>` or three.js, QGIS Qgis2threejs |
-| **Suggested code location** | `projects/17-web-publishing/`                                                                      |
+| **Suggested code location** | `pipeline/projects/17-web-publishing/`                                                             |
 
 ## Goal
 

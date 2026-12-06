@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"],
+      "env": {
+        "BLENDER_PORT": "9876",
+        "DISABLE_TELEMETRY": "true"
+      }
+    },
+    "qgis": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "https://github.com/nkarasiak/qgis-mcp/archive/refs/tags/v0.15.5.zip",
+        "qgis-mcp-server"
+      ],
+      "env": {
+        "QGIS_MCP_PORT": "9877"
+      }
+    }
+  }
+}

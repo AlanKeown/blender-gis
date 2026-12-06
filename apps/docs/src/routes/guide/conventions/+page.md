@@ -39,7 +39,7 @@ Every project reads the same TOML, whether the script runs in ArcPy, PyQGIS, the
 stack or Blender:
 
 ```toml
-# projects/01-shaded-relief/config.toml
+# pipeline/projects/01-shaded-relief/config.toml
 [aoi]
 name = "example-ridge"
 crs = "EPSG:7855"              # GDA2020 / MGA zone 55

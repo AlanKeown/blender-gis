@@ -10,7 +10,7 @@ title: 03 Terrain analysis shading
 | **Status**                  | Planned                                                                                 |
 | **Data**                    | DEM; QGIS slope/aspect rasters for comparison                                           |
 | **Tools**                   | Blender shader nodes, BlenderGIS terrain analysis nodes, QGIS / gdaldem                 |
-| **Suggested code location** | `projects/03-terrain-analysis-shading/`                                                 |
+| **Suggested code location** | `pipeline/projects/03-terrain-analysis-shading/`                                        |
 
 ## Goal
 

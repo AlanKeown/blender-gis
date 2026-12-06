@@ -10,7 +10,7 @@ title: 11 Rule-based vegetation and rocks
 | **Status**                  | Planned                                                                                           |
 | **Data**                    | DEM; land cover / vegetation classes; optional moisture or TWI raster                             |
 | **Tools**                   | QGIS, Blender Geometry Nodes, asset library (e.g. Poly Haven or Blender's online asset libraries) |
-| **Suggested code location** | `projects/11-procedural-vegetation/`                                                              |
+| **Suggested code location** | `pipeline/projects/11-procedural-vegetation/`                                                     |
 
 ## Goal
 

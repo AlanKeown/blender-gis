@@ -10,7 +10,7 @@ title: 19 AI-assisted pipeline via MCP
 | **Status**                  | Planned                                                                                     |
 | **Data**                    | Any earlier project's inputs                                                                |
 | **Tools**                   | QGIS MCP, Blender Lab MCP or MCP for Blender, an MCP client                                 |
-| **Suggested code location** | `projects/19-agentic-pipeline/`                                                             |
+| **Suggested code location** | `pipeline/projects/19-agentic-pipeline/`                                                    |
 
 ## Goal
 

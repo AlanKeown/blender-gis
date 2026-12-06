@@ -10,7 +10,7 @@ title: 05 Extruded city from OSM and local footprints
 | **Status**                  | Planned                                                                                         |
 | **Data**                    | OpenStreetMap buildings, roads and landuse; optional authoritative footprints with heights; DEM |
 | **Tools**                   | QGIS (QuickOSM), BlenderGIS or Blosm, Geometry Nodes                                            |
-| **Suggested code location** | `projects/05-osm-city/`                                                                         |
+| **Suggested code location** | `pipeline/projects/05-osm-city/`                                                                |
 
 ## Goal
 

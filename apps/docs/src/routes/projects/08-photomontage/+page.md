@@ -10,7 +10,7 @@ title: 08 Photomontage from geotagged photos
 | **Status**                  | Planned                                                                                                               |
 | **Data**                    | Geotagged photographs (EXIF GPS + heading, focal length); DEM; proposal model; surveyed camera positions if available |
 | **Tools**                   | BlenderGIS (cameras from geotagged photos), ImageGIS2Camera (optional), ExifTool, fSpy (optional)                     |
-| **Suggested code location** | `projects/08-photomontage/`                                                                                           |
+| **Suggested code location** | `pipeline/projects/08-photomontage/`                                                                                  |
 
 ## Goal
 

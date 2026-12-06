@@ -10,7 +10,7 @@ title: 01 Shaded-relief map
 | **Status**                  | Planned                                                                                         |
 | **Data**                    | DEM (Copernicus GLO-30, SRTM, or 1–5 m LiDAR DEM from ELVIS for Australian sites); AOI boundary |
 | **Tools**                   | QGIS / GDAL, Blender (Cycles), optional BlenderGIS                                              |
-| **Suggested code location** | `projects/01-shaded-relief/`                                                                    |
+| **Suggested code location** | `pipeline/projects/01-shaded-relief/`                                                           |
 
 ## Goal
 

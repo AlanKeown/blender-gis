@@ -10,7 +10,7 @@ title: 20 ArcGIS Pro preparation track
 | **Status**                  | Planned                                                            |
 | **Data**                    | Inputs of projects 01, 05 and 10                                   |
 | **Tools**                   | ArcGIS Pro 3.6/3.7 + ArcPy (Windows); optionally arcgis-mcp-bridge |
-| **Suggested code location** | `projects/20-arcgis-pro-track/`                                    |
+| **Suggested code location** | `pipeline/projects/20-arcgis-pro-track/`                           |
 
 ## Goal
 

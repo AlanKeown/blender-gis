@@ -10,7 +10,7 @@ title: 14 LiDAR point-cloud visualisation
 | **Status**                  | Planned                                                                 |
 | **Data**                    | Classified LAS/LAZ (e.g. state LiDAR tiles via ELVIS)                   |
 | **Tools**                   | PDAL (WSL), Blender 5.1+ with Point Cloud IO, Geometry Nodes            |
-| **Suggested code location** | `projects/14-lidar-point-cloud/`                                        |
+| **Suggested code location** | `pipeline/projects/14-lidar-point-cloud/`                               |
 
 ## Goal
 

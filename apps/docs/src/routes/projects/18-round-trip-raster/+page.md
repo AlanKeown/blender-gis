@@ -10,7 +10,7 @@ title: '18 Round-trip: Blender render back into GIS'
 | **Status**                  | Planned                                                          |
 | **Data**                    | Project 01 scene                                                 |
 | **Tools**                   | BlenderGIS (georeferenced camera + render), QGIS                 |
-| **Suggested code location** | `projects/18-round-trip-raster/`                                 |
+| **Suggested code location** | `pipeline/projects/18-round-trip-raster/`                        |
 
 ## Goal
 

@@ -10,7 +10,7 @@ title: 04 3D-printable terrain or catchment tile
 | **Status**                  | Planned                                                                       |
 | **Data**                    | DEM; catchment or island boundary; optional route or stream lines to emboss   |
 | **Tools**                   | QGIS, Blender, 3D Print Toolbox extension, slicer software                    |
-| **Suggested code location** | `projects/04-3d-print-terrain/`                                               |
+| **Suggested code location** | `pipeline/projects/04-3d-print-terrain/`                                      |
 
 ## Goal
 

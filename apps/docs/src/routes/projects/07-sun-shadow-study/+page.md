@@ -10,7 +10,7 @@ title: 07 Sun and shadow study
 | **Status**                  | Planned                                                                       |
 | **Data**                    | Building massing (project 05 or a proposal), DEM, site latitude and longitude |
 | **Tools**                   | Blender Sun Position extension, Cycles or EEVEE                               |
-| **Suggested code location** | `projects/07-sun-shadow-study/`                                               |
+| **Suggested code location** | `pipeline/projects/07-sun-shadow-study/`                                      |
 
 ## Goal
 

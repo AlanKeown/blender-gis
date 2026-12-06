@@ -2,11 +2,11 @@
 title: Repository
 ---
 
-## Suggested layout
+## Repository layout
 
-How you structure the repo is up to you. This is one layout that suits the Windows + WSL
-split. The SveltePress documentation and SvelteKit demo site sit alongside it, wherever you
-choose to place them.
+The accepted layout in [decision 0005](/decisions/0005-repository-layout/) keeps the
+sites and pipeline in one repository. The tree below shows where pipeline files belong
+as the example projects are implemented; not all directories exist yet.
 
 ```text
 blender-gis/
@@ -16,15 +16,22 @@ blender-gis/
 ├── bgis.yml                      # WSL conda-forge environment (see WSL setup)
 ├── config/
 │   └── local.toml                # git-ignored: data root, executables (one per machine)
-├── src/bgis/                     # pure-Python helpers that run anywhere, including inside Blender
-├── scripts/
-│   ├── processing/               # WSL geo stack (GDAL, Rasterio, PDAL)
-│   ├── qgis/                     # PyQGIS / qgis_process
-│   ├── arcpy/                    # Windows + ArcGIS Pro only
-│   └── blender/                  # runs inside Blender (bpy); no third-party imports
-├── projects/
-│   └── NN-slug/                  # one folder per project: config.toml + scripts
-└── tests/
+├── apps/
+│   ├── docs/                    # SveltePress documentation site
+│   └── demo/                    # SvelteKit demo site (planned)
+├── packages/                    # shared site components, added as needed
+├── pipeline/
+│   ├── src/bgis/                # standard-library-only helpers, usable inside Blender
+│   ├── scripts/
+│   │   ├── processing/          # WSL geo stack (GDAL, Rasterio, PDAL)
+│   │   ├── qgis/                # PyQGIS / qgis_process
+│   │   ├── arcpy/               # Windows + ArcGIS Pro only
+│   │   └── blender/             # runs inside Blender (bpy); no third-party imports
+│   ├── projects/
+│   │   └── NN-slug/             # one folder per project: config.toml + scripts
+│   └── tests/
+└── vendor/
+    └── cii-design-system/       # Git submodule used by the sites
 ```
 
 Two rules keep the cross-platform split sane:

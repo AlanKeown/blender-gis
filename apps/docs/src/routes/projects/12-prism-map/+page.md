@@ -10,7 +10,7 @@ title: 12 3D thematic (prism) maps
 | **Status**                  | Planned                                                                                            |
 | **Data**                    | Polygons with a numeric attribute (e.g. ABS census statistics by SA2); optional hexbin aggregation |
 | **Tools**                   | QGIS, BlenderGIS import, Geometry Nodes                                                            |
-| **Suggested code location** | `projects/12-prism-map/`                                                                           |
+| **Suggested code location** | `pipeline/projects/12-prism-map/`                                                                  |
 
 ## Goal
 

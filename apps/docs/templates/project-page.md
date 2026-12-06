@@ -8,7 +8,7 @@
 | **Status**                  | Planned / In progress / Done                                                         |
 | **Data**                    | Datasets, with resolution                                                            |
 | **Tools**                   | Applications, add-ons, versions                                                      |
-| **Suggested code location** | `projects/NN-slug/`                                                                  |
+| **Suggested code location** | `pipeline/projects/NN-slug/`                                                         |
 
 ## Goal
 

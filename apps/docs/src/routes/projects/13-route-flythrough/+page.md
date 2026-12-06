@@ -10,7 +10,7 @@ title: 13 Route fly-through
 | **Status**                  | Planned                                                                |
 | **Data**                    | GPX track (walk, ride or drive); DEM; orthophoto                       |
 | **Tools**                   | QGIS, Blosm (GPX import) or BlenderGIS, Blender curves and constraints |
-| **Suggested code location** | `projects/13-route-flythrough/`                                        |
+| **Suggested code location** | `pipeline/projects/13-route-flythrough/`                               |
 
 ## Goal
 

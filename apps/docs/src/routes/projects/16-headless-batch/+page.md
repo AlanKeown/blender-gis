@@ -10,7 +10,7 @@ title: 16 Headless, config-driven batch rendering
 | **Status**                  | Planned                                                                    |
 | **Data**                    | A list of AOIs (GeoPackage) and the DEM/imagery sources used in project 01 |
 | **Tools**                   | WSL geo stack, Blender `-b` (Windows or WSL), `bpy` module (optional)      |
-| **Suggested code location** | `projects/16-headless-batch/`                                              |
+| **Suggested code location** | `pipeline/projects/16-headless-batch/`                                     |
 
 ## Goal
 

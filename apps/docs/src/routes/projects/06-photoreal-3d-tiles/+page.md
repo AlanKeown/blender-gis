@@ -10,7 +10,7 @@ title: 06 Photoreal context from 3D Tiles
 | **Status**                  | Planned                                                                               |
 | **Data**                    | Google Photorealistic 3D Tiles (API key + billing account) or another 3D Tiles source |
 | **Tools**                   | Blosm (3D Tiles import)                                                               |
-| **Suggested code location** | `projects/06-photoreal-3d-tiles/`                                                     |
+| **Suggested code location** | `pipeline/projects/06-photoreal-3d-tiles/`                                            |
 
 ## Goal
 

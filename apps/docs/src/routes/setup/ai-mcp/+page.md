@@ -3,14 +3,32 @@ title: AI / MCP integration
 ---
 
 An MCP-capable AI client (Claude Desktop, Claude Code, VS Code agents and others) can drive
-**QGIS** for data preparation and **Blender** for scene building at the same time. Both
-servers run on **Windows**, next to the applications they control.
+**QGIS** for data preparation and **Blender** for scene building at the same time. The
+applications and their plugins run on **Windows**. The MCP servers can run alongside
+them on Windows or with the AI client in WSL. Access from WSL to Windows loopback
+requires WSL mirrored networking; see [WSL setup](/setup/wsl/).
 
 ```text
 AI client ──stdio──► QGIS MCP server  ──TCP──► QGIS plugin   ──► PyQGIS
           ──stdio──► Blender MCP server ──TCP──► Blender add-on ──► bpy (+ BlenderGIS ops)
           ──HTTP───► (optional) Esri Location Services MCP, gis-mcp, …
 ```
+
+## Claude Code in this repo
+
+The repo root has a `.mcp.json` that registers both servers for Claude Code at project
+scope, so there's nothing to add by hand:
+
+| Server    | Package                                 | Port   |
+| --------- | --------------------------------------- | ------ |
+| `blender` | MCP for Blender (`uvx mcp-for-blender`) | `9876` |
+| `qgis`    | `qgis-mcp-server`, release **v0.15.5**  | `9877` |
+
+Claude Code asks you to approve the servers the first time it starts in the repo. You
+still need to set up the Windows side yourself: install the Blender add-on and the QGIS
+plugin as described below, set their ports to match, and keep both applications open.
+The file runs `uvx` from your PATH, so `uv` must be installed in WSL. Other clients,
+such as Codex, need their own registration (see below).
 
 ## Blender: choose one server
 
@@ -30,12 +48,27 @@ wraps BlenderGIS directly: the agent calls BlenderGIS through `bpy.ops` (e.g.
 ## QGIS
 
 1. In QGIS: **Plugins → Manage and Install → "QGIS MCP"** (official plugin repository;
-   supports QGIS 3.28 to 4.x). Start its server from the toolbar.
-2. Register the server with your client, pinning a release tag rather than `main`:
+   supports QGIS 3.28 to 4.x). Set the plugin's port to **9877**, enable auto-start,
+   and start its server from the toolbar. Reserve **9876** for Blender.
+2. Register the server with your client, pinning a release tag rather than `main`.
+   Claude Code in this repo already has it from `.mcp.json`, so only run this for use
+   in other projects:
 
 ```bash
 claude mcp add -s user qgis -- uvx --from https://github.com/nkarasiak/qgis-mcp/archive/refs/tags/<tag>.zip qgis-mcp-server
 ```
+
+Set `QGIS_MCP_PORT=9877` in the client's server environment. For Codex in WSL,
+the tested configuration uses release **v0.15.5**, matching the installed plugin:
+
+```bash
+codex mcp add qgis --env QGIS_MCP_PORT=9877 -- uvx --from https://github.com/nkarasiak/qgis-mcp/archive/refs/tags/v0.15.5.zip qgis-mcp-server
+```
+
+Use the absolute path to `uvx` if the client cannot find it on its PATH. Codex stores
+this registration in `~/.codex/config.toml`, making it available across projects.
+Restart Codex after registering the server, and keep QGIS open. Update the pinned
+release and plugin together when upgrading.
 
 > **Port collisions**
 >
