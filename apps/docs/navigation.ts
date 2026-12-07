@@ -165,6 +165,18 @@ const decisions: LinkItem[] = [
       {
         title: '0009 Deployment',
         to: '/decisions/0009-deployment-github-actions-wrangler/'
+      },
+      {
+        title: '0010 Brand identity',
+        to: '/decisions/0010-brand-identity-and-assets/'
+      },
+      {
+        title: '0011 GPU and rendering',
+        to: '/decisions/0011-gpu-and-rendering/'
+      },
+      {
+        title: '0012 Blender versions',
+        to: '/decisions/0012-blender-installation-and-versioning/'
       }
     ]
   }
