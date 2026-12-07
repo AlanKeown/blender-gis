@@ -13,7 +13,7 @@ runs the open-source processing pipeline, headless jobs and the documentation si
 │  Git for Windows · uv · MCP servers (Blender, QGIS) · AI client          │
 │                                                                          │
 │  C:\Projects\AlanKeown_git\blender-gis   ← Windows working copy          │
-│  C:\GISData\blender-gis                  ← shared data root (not in Git) │
+│  C:\Projects\GISData\blender-gis         ← shared data root (not in Git) │
 └───────────────┬──────────────────────────────────────────────────────────┘
                 │ /mnt/c/...                    \\wsl.localhost\Ubuntu-26.04\...
 ┌───────────────▼──────────── Ubuntu 26.04 on WSL2 ────────────────────────┐

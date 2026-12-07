@@ -33,13 +33,15 @@ cameras jitter. So:
   scripts, do it yourself.
 - Store the origin, so any export can be transformed back.
 
-## 4. One config per project
+## 4. One config per demonstration
 
-Every project reads the same TOML, whether the script runs in ArcPy, PyQGIS, the WSL geo
-stack or Blender:
+Each demonstration has its own config. All stages of that demonstration read the same
+TOML, whether the script runs in ArcPy, PyQGIS, the WSL geo stack or Blender. Projects
+with multiple demonstrations, such as [shaded relief](/projects/01-shaded-relief/),
+keep separate configs for each AOI and its settings:
 
 ```toml
-# pipeline/projects/01-shaded-relief/config.toml
+# Suggested location: pipeline/projects/01-shaded-relief/01.1-batlow/config.toml
 [aoi]
 name = "example-ridge"
 crs = "EPSG:7855"              # GDA2020 / MGA zone 55

@@ -41,6 +41,29 @@ Two rules keep the cross-platform split sane:
 2. **No absolute paths in code.** Read paths from a machine-specific, git-ignored config
    and from portable per-project `config.toml` files.
 
+## Data and demonstration working directories
+
+The shared data root is `C:\Projects\GISData\blender-gis` on Windows, accessible
+as `/mnt/c/Projects/GISData/blender-gis` from WSL. It is separate from both Git clones.
+The shaded-relief working directories are already set up:
+
+```text
+C:\Projects\GISData\blender-gis\
+└── 01-shaded-relief\
+    ├── 01.1-batlow\
+    ├── 01.2-lobs-hole\
+    └── 01.3-blowering-reservoir\
+```
+
+Keep data, working GIS/Blender files and full-resolution renders in the corresponding
+demonstration directory. Commit portable scripts and per-demonstration configs under
+`pipeline/projects/01-shaded-relief/`; record machine-specific paths in each clone's
+`config/local.toml`. See the [shaded-relief project](/projects/01-shaded-relief/) for
+the demonstration list and results. Each of these working directories contains a
+same-named `.qgz` project set to **GDA2020 / MGA zone 55 (EPSG:7855)**, plus `raw/`,
+`derived/` and `results/` subdirectories. The QGIS projects use relative data paths;
+keep their data within the corresponding demonstration directory when possible.
+
 ## Two clones, one remote
 
 ```text

@@ -35,7 +35,7 @@ Then, in **Edit → Preferences**:
    - _3D Print Toolbox_
 4. **Add-ons → ⌄ → Install from Disk…**: install
    - **BlenderGIS**: the zip from the latest GitHub release of `domlysz/BlenderGIS`.
-     In its preferences, set a **cache folder** (e.g. `C:\GISData\cache\blendergis`) and
+     In its preferences, set a **cache folder** (e.g. `C:\Projects\GISData\cache\blendergis`) and
      paste your **OpenTopography API key** (free from opentopography.org).
    - **Blosm**: the zip from its Gumroad page (the base version is free). Do not unzip it.
 5. Save preferences.
@@ -76,7 +76,7 @@ Plugins (**Plugins → Manage and Install**):
 ## 4. Folders
 
 ```powershell
-New-Item -ItemType Directory -Force C:\GISData\blender-gis\raw, C:\GISData\blender-gis\derived, C:\GISData\cache
+New-Item -ItemType Directory -Force C:\Projects\GISData\blender-gis\raw, C:\Projects\GISData\blender-gis\derived, C:\Projects\GISData\cache
 ```
 
 The repository already lives at `C:\Projects\AlanKeown_git\blender-gis`. See

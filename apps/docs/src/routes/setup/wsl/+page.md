@@ -149,7 +149,7 @@ browsers at `localhost`.
 
 ## 6. Where to put data
 
-- Shared, durable data: `/mnt/c/GISData/blender-gis` (the same folder Windows apps see).
+- Shared, durable data: `/mnt/c/Projects/GISData/blender-gis` (the same folder Windows apps see).
 - Heavy intermediate processing (PDAL pipelines, raster mosaics): stage into
   `~/scratch` on ext4, process, then copy deliverables back. Cross-filesystem I/O on
   `/mnt/c` is markedly slower than ext4.

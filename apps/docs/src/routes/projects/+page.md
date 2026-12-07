@@ -2,9 +2,14 @@
 title: Project catalogue
 ---
 
-Twenty demonstrations, each chosen to show something Blender adds to a GIS workflow. Levels are relative: _Introductory_ projects need only the core toolchain, while _Advanced_ ones combine several techniques or tools.
+Twenty projects, each chosen to show something Blender adds to a GIS workflow. Levels are relative: _Introductory_ projects need only the core toolchain, while _Advanced_ ones combine several techniques or tools.
 
 Suggested build order: **01 → 05 → 13 → 02 → 09 → 14 → 16**. That sequence establishes the terrain, vector and animation foundations, then automates them.
+
+Project **01 Shaded-relief map** contains three demonstrations: **01.1 Batlow**,
+**01.2 Lobs Hole** and **01.3 Blowering Reservoir**. See its
+[project page](/projects/01-shaded-relief/#demonstrations) for working directories and
+results for each demonstration.
 
 ## Terrain & cartography
 

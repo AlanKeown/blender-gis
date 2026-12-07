@@ -14,7 +14,8 @@ checking data with Blender for geometry, light, motion and output.
 > **Status**
 >
 > These pages document the **plan**: what can be achieved, how to set up the
-> environment, and a catalogue of 20 demonstration projects. Each project page has a
+> environment, and a catalogue of 20 projects. Shaded relief includes three demonstrations: Batlow,
+> Lobs Hole and Blowering Reservoir. Each project page has a
 > **Results** section that will be filled in as the project is built.
 
 ## Where to start
@@ -23,7 +24,7 @@ checking data with Blender for geometry, light, motion and output.
 
 - **[Setup](/setup/)**: Windows 11 for Blender, QGIS and ArcGIS Pro; Ubuntu on WSL2 for the open-source pipeline; VS Code and Git across both.
 
-- **[Projects](/projects/)**: Twenty demonstrations, from shaded relief and 3D-printed terrain to LiDAR, flood animation, headless batch rendering and AI-driven pipelines.
+- **[Projects](/projects/)**: Twenty projects, from shaded relief and 3D-printed terrain to LiDAR, flood animation, headless batch rendering and AI-driven pipelines.
 
 - **[Research validation](/reference/research-validation/)**: A claim-by-claim check of the original research notes, with corrections as at November 2026.
 
