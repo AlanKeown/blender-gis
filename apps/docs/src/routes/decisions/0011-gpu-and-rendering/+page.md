@@ -39,6 +39,7 @@ show data, where colours must match a legend and the design-system palette exact
 
   Scenes that genuinely need more render on CPU, or on the optional services in 0003
   (Kaggle's 16 GB GPUs for scripted jobs, SheepIt for distributed animation frames).
+
 - **Colour management:**
   - The **Standard** view transform for thematic and data-driven renders, so colour
     ramps match their legends and the design-system palette.

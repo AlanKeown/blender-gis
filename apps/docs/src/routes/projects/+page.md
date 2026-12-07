@@ -8,7 +8,7 @@ Suggested build order: **01 → 05 → 13 → 02 → 09 → 14 → 16**. That se
 
 Project **01 Shaded-relief map** contains three demonstrations: **01.1 Batlow**,
 **01.2 Lobs Hole** and **01.3 Blowering Reservoir**. See its
-[project page](/projects/01-shaded-relief/#demonstrations) for working directories and
+[project page](/projects/01-shaded-relief/#Demonstrations) for working directories and
 results for each demonstration.
 
 ## Terrain & cartography
