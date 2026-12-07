@@ -7,7 +7,7 @@ title: 01 Shaded-relief map
 | **Group**                   | Terrain & cartography                                                                           |
 | **Showcases**               | Cartographic relief rendering; DEM → displacement; orthographic map camera                      |
 | **Level**                   | Introductory                                                                                    |
-| **Status**                  | In progress — all four model style studies complete; Batlow 2 m A2 baseline complete            |
+| **Status**                  | Complete — visual and print review accepted 7 December 2026                                     |
 | **Data**                    | DEM (Copernicus GLO-30, SRTM, or 1–5 m LiDAR DEM from ELVIS for Australian sites); AOI boundary |
 | **Tools**                   | QGIS / GDAL, Blender (Cycles), optional BlenderGIS                                              |
 | **Suggested code location** | `pipeline/projects/01-shaded-relief/`                                                           |
@@ -20,32 +20,40 @@ Produce a print-quality, exaggerated shaded-relief map of a mountain range or ca
 
 This project includes three demonstrations of the workflow below. Their working
 directories and QGIS projects are set up outside the Git repository. Elevation data
-and hillshade are loaded; Batlow's 2 m Blender render and A2 print map are complete.
-Three-way Blender crop studies are also complete for Batlow 1 m, Lobs Hole and Blowering.
+and hillshade are loaded. Full-map cartographic renders, print PDFs and editable QGIS
+and Blender outputs are complete for both Batlow models, Lobs Hole and Blowering.
 
-The completed A2 map is the technical baseline. The hand-drawn cartographic treatment
-is being evaluated through the crop studies; full-map cartographic prints remain the
-next stage.
+The first Batlow A2 map and four crop studies remain available as earlier stages.
+The full-map edition applies refined generalisation, local lighting, aerial perspective,
+soft tonal transitions and distinct water colour across the complete model extents.
+The user accepted the visual and print review on **7 December 2026**. The completed
+PDFs now carry the source-specific NSW attribution and derivative notice.
 
-| Demonstration                | Windows working directory                                                   | Status                                             |
-| ---------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------- |
-| **01.1 Batlow**              | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.1-batlow`              | 2 m A2 baseline; both model style studies complete |
-| **01.2 Lobs Hole**           | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.2-lobs-hole`           | DEM export and style study complete                |
-| **01.3 Blowering Reservoir** | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.3-blowering-reservoir` | DEM export and style study complete                |
+| Demonstration                | Windows working directory                                                   | Status                                        |
+| ---------------------------- | --------------------------------------------------------------------------- | --------------------------------------------- |
+| **01.1 Batlow**              | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.1-batlow`              | Both full-map A2 cartographic prints rendered |
+| **01.2 Lobs Hole**           | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.2-lobs-hole`           | Full-map A1 cartographic print rendered       |
+| **01.3 Blowering Reservoir** | `C:\Projects\GISData\blender-gis\01-shaded-relief\01.3-blowering-reservoir` | Full-map A2 cartographic print rendered       |
 
 From WSL, the same directories are available under
 `/mnt/c/Projects/GISData/blender-gis/01-shaded-relief/`, with the same directory names.
 
 ### Results at a glance
 
-| Model         | DEM export / model extent          | Completed print or comparison               | Study print scale | Study directory, relative to its working directory |
-| ------------- | ---------------------------------- | ------------------------------------------- | ----------------- | -------------------------------------------------- |
-| Batlow 2 m    | 10 × 10 km, plus available context | A2 baseline map; A/B/C study of a 3 km crop | 1:25,000          | `results/batlow-style-study/`                      |
-| Batlow 1 m    | 5 × 5 km, plus 450 m context       | A/B/C study of a 1.5 km crop                | 1:12,500          | `results/batlow-1m-style-study/`                   |
-| Lobs Hole 2 m | 12 × 12 km source coverage         | A/B/C study of a 3 km crop                  | 1:25,000          | `results/lobs-hole-style-study/`                   |
-| Blowering 2 m | 10 × 10 km source coverage         | A/B/C study of a 3 km crop                  | 1:25,000          | `results/blowering-style-study/`                   |
+| Model         | Full map extent | Print size / scale         | Cartographic output directory, relative to its working directory |
+| ------------- | --------------- | -------------------------- | ---------------------------------------------------------------- |
+| Batlow 2 m    | 10 × 10 km      | A2; 400 mm frame; 1:25,000 | `results/cartographic-10km-2m-v1/`                               |
+| Batlow 1 m    | 5 × 5 km        | A2; 400 mm frame; 1:12,500 | `results/cartographic-5km-1m-v1/`                                |
+| Lobs Hole 2 m | 12 × 12 km      | A1; 480 mm frame; 1:25,000 | `results/cartographic-12km-2m-v1/`                               |
+| Blowering 2 m | 10 × 10 km      | A2; 400 mm frame; 1:25,000 | `results/cartographic-10km-2m-v1/`                               |
 
-**Review all four:** open
+**Full-map review PDF:**
+`C:\Projects\GISData\blender-gis\01-shaded-relief\01.1-batlow\results\cartographic-full-maps.pdf`.
+It contains **three A2 pages and one A1 page**. Print at **100% / actual size**, selecting
+paper by PDF page size and disabling fit-to-page. Each standalone print is `map.pdf`
+in the directory above.
+
+**Earlier crop comparisons:** open
 `C:\Projects\GISData\blender-gis\01-shaded-relief\01.1-batlow\results\shaded-relief-style-studies.pdf`.
 Print **A3 landscape at 100% / actual size**, with fit-to-page disabled. Each panel
 is 120 mm wide and each page states its scale. The full Batlow 2 m baseline is
@@ -150,6 +158,108 @@ Cycles computes real cast shadows and soft ambient occlusion. A GIS hillshade on
 High-resolution PNG/TIFF; optional georeferenced GeoTIFF via BlenderGIS (see project 18)
 
 ## Results
+
+### Full-map cartographic edition
+
+![Full-map cartographic relief for both Batlow models, Lobs Hole and Blowering Reservoir](/images/projects/01-shaded-relief/cartographic-full-maps.webp)
+
+The full edition extends treatment C to all four model extents. It retains **1.5×
+vertical exaggeration**, EPSG:7855 positioning, AHD71 heights and each local origin.
+The original DEM exports, baseline print and crop studies are unchanged.
+
+#### Refinements
+
+- **Ridge definition:** finer Gaussian scales of **σ6 / σ24 m** for the 2 m models,
+  or **σ3 / σ12 m** for Batlow 1 m. A 0.15 mid-scale ridge enhancement adds back part
+  of the difference between the fine and broad surfaces. These are separate
+  cartographic derivatives, not edits to the authoritative terrain.
+- **Local lighting:** registered 285°, 315° and 345° slope-lighting passes at 30°
+  elevation, with regional masks and aerial contrast from 0.60 to 1.20.
+- **Readable dark slopes:** the compositor recovers signed, back-facing illumination
+  from the same normal field where Lambert passes clipped it. A soft ink-limit curve
+  retains slope variation instead of flattening dark faces. Earlier tonal proofs
+  remain under `tonal-trial-01/` in both Batlow outputs and Lobs Hole.
+- **Colour:** warm near-white highlights, cool grey shadows, and light blue for
+  inferred reservoir water cores. Highlight compression retains bright-slope variation.
+  The art is an algorithmic interpretation of manual relief principles.
+
+Blender renders the directional passes using **native-resolution world-space normal
+textures**: 1 m for Batlow 1 m, 2 m for the other models. These normals include the
+recorded exaggeration. Supporting geometry uses a **4 m grid for Batlow 1 m** and
+**8 m grids for the others**, keeping the full scenes within available memory while
+retaining finer slope shading. Cast shadows and specular reflections are omitted.
+Changing exaggeration requires regenerating the normal field and lighting passes.
+
+The masters are **16-bit RGB PNG and GeoTIFF**, at **4,724 × 4,724 pixels** for the
+400 mm frames and **5,669 × 5,669 pixels** for Lobs Hole's 480 mm frame. Effective
+resolution is approximately 300 dpi. Each PDF's page box and map-frame scale are
+normalised to avoid Qt/QGIS physical-size rounding. Lobs Hole uses A1 to retain its
+full 12 km coverage at 1:25,000.
+
+#### Water and edge limits
+
+The water illustrations use the largest connected elevation-window component:
+
+| Map       | Elevation window  | Native core cells | Meaning                                             |
+| --------- | ----------------- | ----------------- | --------------------------------------------------- |
+| Lobs Hole | 542.3 ± 0.6 m AHD | 1,198,559         | Inferred from the flat plateau in the supplied DEM  |
+| Blowering | 370.7 ± 0.3 m AHD | 4,742,684         | Inferred core; previous synthetic gap fill retained |
+
+Core elevations are preserved during generalisation. The colour mask is area-resampled
+at output pixels to soften its edges. These masks are **not surveyed shorelines,
+bathymetry or verified acquisition-date water extents**. They are recorded as inferred
+water cores in the legends and audits.
+
+Terrain context remains limited to supplied coverage: Batlow 2 m has no northern
+padding; Lobs Hole and Blowering use the full source boundaries. Filters and derivatives
+use nearest-value boundary handling there. No terrain beyond those extents is invented,
+and acquisition seams may remain visible.
+
+#### Saved outputs and validation
+
+Each full-map directory contains:
+
+| File                                                                                     | Purpose                                                                  |
+| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `map.pdf`                                                                                | Full-map print at the stated paper size and scale                        |
+| `map.tif`, `map.png`                                                                     | Registered 16-bit colour masters; PNG also has a world file              |
+| `map.qgz`, `layout.qpt`                                                                  | Independent editable QGIS project and print-layout template              |
+| `cartographic.blend`, `cartographic.georef.json`                                         | Self-contained terrain scene with packed final colour and georeferencing |
+| `lighting.blend`, `directional-*.png`                                                    | Packed normal-texture scene and directional passes                       |
+| `generalised-dem.tif`, `world-normals.png`, `tonal-masks.tif`, `water-core.tif`          | Terrain and compositing inputs                                           |
+| `config.toml`, `map.json`, `render.json`, `finish.json`, `scene.json`, `validation.json` | Settings, geometry counts, checksums and validation                      |
+
+The original QGIS projects remain unchanged; `map.qgz` is a separate project inside
+each output directory and uses relative data paths. The full-map scenes were saved,
+reopened and rendered at native pixel size on a small centre crop to verify their
+packed colour texture and coordinate mapping. Saved camera and resolution remain
+the full-map settings.
+
+Independent checks verified unchanged source hashes, full extents, EPSG:7855,
+RGB bit depth, page dimensions and scale. **1,849 geographic samples per map** checked
+directional illumination against the normal field. Additional samples checked signed
+lighting and palette composition, excluding ambiguous shoreline transition pixels.
+The final PDFs were rasterised for visual review.
+
+#### Reproduction
+
+Settings are in each model config's `[cartographic]` section. Shared scripts live under
+`pipeline/projects/01-shaded-relief/`:
+
+1. In QGIS Python, call `prepare_cartographic(working_directory, config_text)` from
+   `prepare_cartographic.py`.
+2. Run `render_cartographic.py` in background Blender with the output directory after
+   `--`. Keep `render_style_study.py` beside it for its mesh helper.
+3. In QGIS, call `finish_cartographic(output_directory)` from `finish_cartographic.py`.
+4. Run `package_cartographic_scene.py` in background Blender with that directory, then
+   call `validate_cartographic(output_directory)` from `validate_cartographic.py` in QGIS.
+5. Call `combine_cartographic(working_root)` from `combine_cartographic.py` for the
+   mixed-size four-page PDF and overview.
+
+Executed scripts and config snapshots are kept beside outputs. Existing directories
+and final artifacts are protected from accidental replacement. **Visual and print
+review passed on 7 December 2026.** The licence closeout below records the source
+terms, attribution and source extraction dates recorded from the TIFF Modified properties.
 
 ### 01.1 Batlow
 
@@ -341,9 +451,9 @@ uses OSGeo4W's `pypdf` to normalise the PDF's physical size. Existing outputs ar
 
 #### Cartographic style study
 
-The A2 render above establishes the geometry, scale and print workflow. The goal's
-hand-drawn relief character remains an artistic refinement target. A three-way study
-compares the existing render with generalisation and manual-inspired tonal treatment:
+The earlier A2 baseline established geometry, scale and print workflow. The crop study
+below evaluated the goal's hand-drawn relief character before the full-map edition.
+It compares that baseline with generalisation and manual-inspired tonal treatment:
 
 ![Batlow style study comparing the current render, generalised terrain, and cartographic shading](/images/projects/01-shaded-relief/batlow-style-study.webp)
 
@@ -372,8 +482,8 @@ curve retains subtle variation on light-facing slopes. The initial tonal trial, 
 clipped many slopes to white, is retained under `tonal-pass-01/` for comparison.
 
 This is an algorithmic study of manual relief principles, not hand-painted artwork.
-Smoothing can remove small geographic features; the next stylistic refinement should
-check ridge and valley definition at print size. The source DEM, full A2 map and print
+Smoothing can remove small geographic features; these findings informed finer ridge
+and valley definition in the full-map edition. The source DEM, baseline A2 map and print
 scene remain unchanged. The study follows principles illustrated by
 [Patterson's manual relief](https://shadedrelief.com/manual_relief/) and
 [ETH's local illumination adjustments](https://ikgrelief.ethz.ch/analytical/local-adjustments/).
@@ -441,8 +551,8 @@ Each retains **1.5× exaggeration**.
 The stronger relief makes the illumination differences clear. C produces a lighter
 cartographic treatment, while fine ridge definition still warrants refinement at print
 size. Files are in `results/lobs-hole-style-study/`; the portable config is
-`pipeline/projects/01-shaded-relief/01.2-lobs-hole/config.toml`. Full-map print output
-remains a later stage.
+`pipeline/projects/01-shaded-relief/01.2-lobs-hole/config.toml`. The full-map A1 edition
+is recorded above.
 
 ### 01.3 Blowering Reservoir
 
@@ -504,8 +614,8 @@ elevations are retained during generalisation: **1,206,907 source cells** in the
 4 km terrain context. C gives its **489,882 output pixels** a uniform light tone.
 This is an illustrative mask derived from elevation, not a validated shoreline or
 new historical reservoir-level estimate. Shoreline transition pixels remain a review
-area. A separate water colour would help distinguish water from bright land slopes
-in a final cartographic map.
+area. The later full-map edition uses a separate water colour to distinguish water
+from bright land slopes.
 
 Files are under `results/blowering-style-study/`; the portable config is
 `pipeline/projects/01-shaded-relief/01.3-blowering-reservoir/config.toml`. The study
@@ -546,19 +656,74 @@ units, origin and exaggeration. Source checksums remained unchanged. The origina
 projects were read without replacing the user's open project; the standalone study
 layouts are saved as templates rather than added to those projects.
 
-**Next:** refine treatment C's ridge and valley definition at print size, choose a
-distinct water tone for the reservoir maps, and apply the preferred treatment to the
-full map extents. The crop studies establish the comparison; full cartographic print
-maps for the other three models remain to be produced.
+The crop studies are retained alongside the completed full-map edition. The user
+accepted the visual and print review on **7 December 2026**. Inferred water cores and
+data-edge limits remain documented characteristics of the maps.
 
 ## Data and licences
 
-| Demonstration            | Dataset                                                                         | Source                                                       | Licence                                      |
-| ------------------------ | ------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------- |
-| 01.1 Batlow              | Tumut 2013 / Yarrangobilly 2013, 1 m; Tumut 2017 / Yarrangobilly 2018, 2 m DEMs | Supplied NSW Spatial Services tiles and metadata             | Confirm supplied licence before publication  |
-| 01.2 Lobs Hole           | Yarrangobilly 2018, 2 m DEM                                                     | Supplied NSW Spatial Services tiles and metadata             | Confirm supplied licence before publication  |
-| 01.3 Blowering Reservoir | Tumut 2017, 2 m DEM; three GA 1-second comparison DEMs                          | Supplied NSW Spatial Services and Geoscience Australia files | Confirm supplied licences before publication |
+| Use                              | Dataset                                                                  | Custodian            | Recorded licence                                                                                                 |
+| -------------------------------- | ------------------------------------------------------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Batlow rendered maps             | Tumut / Yarrangobilly 2013 1 m; Tumut 2017 / Yarrangobilly 2018 2 m DEMs | NSW Spatial Services | [CC BY 3.0 Australia](https://creativecommons.org/licenses/by/3.0/au/), stated in supplied tile metadata         |
+| Lobs Hole rendered map           | Yarrangobilly 2018 2 m DEM                                               | NSW Spatial Services | CC BY 3.0 Australia, stated in supplied tile metadata                                                            |
+| Blowering rendered map           | Tumut 2017 2 m DEM, with documented synthetic gap fill                   | NSW Spatial Services | CC BY 3.0 Australia, stated in supplied tile metadata                                                            |
+| Blowering comparison layers only | GA SRTM-derived 1-second DEM, DEM-S and DEM-H                            | Geoscience Australia | Supplied `Ancillary/NEDF_CClicence_template.rtf` identifies CC BY 3.0 Australia; retain product-specific notices |
+
+### Licence evidence and attribution
+
+The user supplied [Geoscience Australia's copyright policy](https://www.ga.gov.au/copyright).
+It gives a **CC BY 4.0 International default for GA-owned website material**, with
+exceptions for third-party content and product-specific copyright statements. Its
+[attribution guidance](https://www.ga.gov.au/copyright/copyright-attributing-material-sources-from-geoscience-australias-website)
+requires creator and Commonwealth copyright credit, a source link and a licence link;
+derivatives use the specified derivative attribution.
+
+The four rendered maps use **NSW Spatial Services DEMs**, rather than the GA comparison
+layers. All **101 supplied NSW tile metadata HTML files** were checked; they contain
+the same notice identifying **Creative Commons Attribution 3.0 Australia** and the
+required copyright credit **© Department Finance, Services and Innovation**. The GA
+website's general CC BY 4.0 policy is not substituted for those source-specific terms.
+
+The final print credits use this form, with the appropriate dataset title:
+
+> Based on NSW Spatial Services [dataset title]. © Department Finance, Services and
+> Innovation. CC BY 3.0 AU. https://creativecommons.org/licenses/by/3.0/au/
+
+The derivative notice identifies reprojection, infill where applicable, generalisation,
+1.5× exaggeration and shading. Each output directory includes **`ATTRIBUTION.txt`**;
+retain it with standalone rasters and scenes and carry the attribution into captions
+or credits when publishing them separately. Earlier baseline and study PDFs are
+archival stages; the current `map.pdf` files and combined full-map book carry the
+updated credits. The approved raster artwork and Blender scenes are unchanged.
+
+The supplied NSW notice also asks derived products to mark the **source database
+extraction date** and retain its IP notices, including its stated external-cloud terms.
+The user confirmed that extraction dates are recorded in each source TIFF's **Modified**
+property. Those timestamps are interpreted in **Australia/Sydney** time and retained
+individually in `pipeline/projects/01-shaded-relief/source-extraction-dates.json`.
+
+| Source data                                     | Extraction date (Australia/Sydney) | TIFFs |
+| ----------------------------------------------- | ---------------------------------- | ----: |
+| Batlow NSW 1 m                                  | 7 December 2026                    |    22 |
+| Batlow NSW 2 m                                  | 7 December 2026                    |    18 |
+| Lobs Hole NSW 2 m                               | 7 December 2026                    |    36 |
+| Blowering Reservoir NSW 2 m                     | 6 December 2026                    |    25 |
+| GA comparison data (not used in the final maps) | 7 December 2026                    |     3 |
+
+The four print credits use the date for their rendered NSW source data and identify
+**TIFF Modified, Australia/Sydney** as its basis. Derivation on **7 December 2026** is
+recorded separately from extraction and source acquisition years.
+`record_source_extraction_dates.py` records the exact Modified timestamps, file sizes
+and relative paths for all **104 source TIFFs**, without changing the source files.
+
+Evidence, metadata-file hashes, the GA policy link, the supplied product-notice
+distinction and the user's review acceptance are recorded in
+`pipeline/projects/01-shaded-relief/source-licences.json`. The working files also include
+`01.1-batlow/results/project-01-closeout.json`. `apply_project_closeout.py` updates print
+credits without rerendering the approved artwork and archives the previous print edition.
 
 ## Notes
 
-_Build log, settings that mattered, and any AI-assisted steps._
+**Project closed out 7 December 2026:** all four full-map cartographic outputs completed,
+validation passed, user visual/print review accepted, and source licence evidence and
+attribution recorded. No publication or deployment was performed as part of closeout.

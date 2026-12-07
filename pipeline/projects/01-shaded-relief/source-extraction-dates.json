@@ -1,0 +1,988 @@
+{
+  "property": "Source TIFF filesystem Modified / Date modified",
+  "interpretation": "User confirmed this property supplies the source extraction date",
+  "timezone": "Australia/Sydney",
+  "file_count": 104,
+  "groups": {
+    "batlow/NSW Government - Spatial Services/DEM/1 Metre": {
+      "file_count": 22,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T08:59:20.566641+11:00",
+      "latest_modified": "2026-12-07T11:51:30.867526+11:00"
+    },
+    "batlow/NSW Government - Spatial Services/DEM/2 Metre": {
+      "file_count": 18,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T09:00:34.270063+11:00",
+      "latest_modified": "2026-12-07T09:00:34.882074+11:00"
+    },
+    "blowering/Federal Government - Geoscience Australia/1_Second_DEM_97278": {
+      "file_count": 1,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T09:38:45.990629+11:00",
+      "latest_modified": "2026-12-07T09:38:45.990629+11:00"
+    },
+    "blowering/Federal Government - Geoscience Australia/1_Second_DEM_Smoothed_97275": {
+      "file_count": 1,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T09:38:54.964925+11:00",
+      "latest_modified": "2026-12-07T09:38:54.964925+11:00"
+    },
+    "blowering/Federal Government - Geoscience Australia/Hydro_Enforced_1_Second_DEM_97276": {
+      "file_count": 1,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T09:39:03.116345+11:00",
+      "latest_modified": "2026-12-07T09:39:03.116345+11:00"
+    },
+    "blowering/NSW Government - Spatial Services/DEM/2 Metre": {
+      "file_count": 25,
+      "dates": ["2026-12-06"],
+      "earliest_modified": "2026-12-06T22:23:40.000000+11:00",
+      "latest_modified": "2026-12-06T22:24:28.000000+11:00"
+    },
+    "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre": {
+      "file_count": 36,
+      "dates": ["2026-12-07"],
+      "earliest_modified": "2026-12-07T08:57:40.102288+11:00",
+      "latest_modified": "2026-12-07T08:57:41.352277+11:00"
+    }
+  },
+  "files": [
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Tumut201312-LID1-AHD_6006070_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17997300,
+      "modified_time_ns": 1796594361095891000,
+      "modified_utc": "2026-12-06T21:59:21.095891+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.095891+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Tumut201312-LID1-AHD_6026070_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18523730,
+      "modified_time_ns": 1796594361741249900,
+      "modified_utc": "2026-12-06T21:59:21.741250+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.741250+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Tumut201312-LID1-AHD_6046070_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17521617,
+      "modified_time_ns": 1796594361195478500,
+      "modified_utc": "2026-12-06T21:59:21.195478+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.195478+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Tumut201312-LID1-AHD_6066070_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18820760,
+      "modified_time_ns": 1796594360793992000,
+      "modified_utc": "2026-12-06T21:59:20.793992+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:20.793992+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_5986064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 16229833,
+      "modified_time_ns": 1796604690834701200,
+      "modified_utc": "2026-12-07T00:51:30.834701+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.834701+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_5986066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 16669829,
+      "modified_time_ns": 1796604690820720300,
+      "modified_utc": "2026-12-07T00:51:30.820720+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.820720+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_5986068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17550300,
+      "modified_time_ns": 1796604690849122100,
+      "modified_utc": "2026-12-07T00:51:30.849122+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.849122+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6006064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 16890218,
+      "modified_time_ns": 1796604690834701200,
+      "modified_utc": "2026-12-07T00:51:30.834701+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.834701+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6006066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17023715,
+      "modified_time_ns": 1796594360992643800,
+      "modified_utc": "2026-12-06T21:59:20.992644+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:20.992644+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6006068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17855967,
+      "modified_time_ns": 1796594360895315900,
+      "modified_utc": "2026-12-06T21:59:20.895316+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:20.895316+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6026064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18192471,
+      "modified_time_ns": 1796604690867526400,
+      "modified_utc": "2026-12-07T00:51:30.867526+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.867526+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6026066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18045750,
+      "modified_time_ns": 1796594361634060700,
+      "modified_utc": "2026-12-06T21:59:21.634061+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.634061+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6026068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17977871,
+      "modified_time_ns": 1796594361298518800,
+      "modified_utc": "2026-12-06T21:59:21.298519+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.298519+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6046064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 17944492,
+      "modified_time_ns": 1796604690833694700,
+      "modified_utc": "2026-12-07T00:51:30.833695+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.833695+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6046066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 16875387,
+      "modified_time_ns": 1796594360566640900,
+      "modified_utc": "2026-12-06T21:59:20.566641+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:20.566641+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6046068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 16948234,
+      "modified_time_ns": 1796594361523119900,
+      "modified_utc": "2026-12-06T21:59:21.523120+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.523120+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6066064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18496631,
+      "modified_time_ns": 1796604690855497200,
+      "modified_utc": "2026-12-07T00:51:30.855497+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.855497+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6066066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18264294,
+      "modified_time_ns": 1796594361421633200,
+      "modified_utc": "2026-12-06T21:59:21.421633+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:21.421633+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6066068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 18712274,
+      "modified_time_ns": 1796594360682385800,
+      "modified_utc": "2026-12-06T21:59:20.682386+00:00",
+      "modified_australia_sydney": "2026-12-07T08:59:20.682386+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6086064_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 19629197,
+      "modified_time_ns": 1796604690827227600,
+      "modified_utc": "2026-12-07T00:51:30.827228+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.827228+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6086066_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 19523648,
+      "modified_time_ns": 1796604690861500400,
+      "modified_utc": "2026-12-07T00:51:30.861501+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.861501+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/Yarrangobilly201312-LID1-AHD_6086068_55_0002_0002_1m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 19046962,
+      "modified_time_ns": 1796604690814528900,
+      "modified_utc": "2026-12-07T00:51:30.814529+00:00",
+      "modified_australia_sydney": "2026-12-07T11:51:30.814529+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_5986070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4629756,
+      "modified_time_ns": 1796594434415643300,
+      "modified_utc": "2026-12-06T22:00:34.415643+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.415643+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_5986072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4743325,
+      "modified_time_ns": 1796594434346863100,
+      "modified_utc": "2026-12-06T22:00:34.346863+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.346863+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6006070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4708822,
+      "modified_time_ns": 1796594434802706400,
+      "modified_utc": "2026-12-06T22:00:34.802706+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.802706+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6006072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4721822,
+      "modified_time_ns": 1796594434702146700,
+      "modified_utc": "2026-12-06T22:00:34.702147+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.702147+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6026070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4813275,
+      "modified_time_ns": 1796594434382368500,
+      "modified_utc": "2026-12-06T22:00:34.382369+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.382369+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6026072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4786130,
+      "modified_time_ns": 1796594434310820500,
+      "modified_utc": "2026-12-06T22:00:34.310821+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.310821+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6046070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4596026,
+      "modified_time_ns": 1796594434270063300,
+      "modified_utc": "2026-12-06T22:00:34.270063+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.270063+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6046072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4421453,
+      "modified_time_ns": 1796594434732611100,
+      "modified_utc": "2026-12-06T22:00:34.732611+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.732611+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6066070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4843537,
+      "modified_time_ns": 1796594434523329800,
+      "modified_utc": "2026-12-06T22:00:34.523330+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.523330+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6066072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4869761,
+      "modified_time_ns": 1796594434446656000,
+      "modified_utc": "2026-12-06T22:00:34.446656+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.446656+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6086070_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4903507,
+      "modified_time_ns": 1796594434487818400,
+      "modified_utc": "2026-12-06T22:00:34.487818+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.487818+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6086072_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4961061,
+      "modified_time_ns": 1796594434561920600,
+      "modified_utc": "2026-12-06T22:00:34.561921+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.561921+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_5986062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4473696,
+      "modified_time_ns": 1796594434632409800,
+      "modified_utc": "2026-12-06T22:00:34.632410+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.632410+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6006062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4467637,
+      "modified_time_ns": 1796594434666399000,
+      "modified_utc": "2026-12-06T22:00:34.666399+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.666399+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6026062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4538441,
+      "modified_time_ns": 1796594434882074300,
+      "modified_utc": "2026-12-06T22:00:34.882074+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.882074+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6046062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4471264,
+      "modified_time_ns": 1796594434847728200,
+      "modified_utc": "2026-12-06T22:00:34.847728+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.847728+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6066062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4758363,
+      "modified_time_ns": 1796594434598031600,
+      "modified_utc": "2026-12-06T22:00:34.598032+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.598032+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6086062_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4769011,
+      "modified_time_ns": 1796594434779151100,
+      "modified_utc": "2026-12-06T22:00:34.779151+00:00",
+      "modified_australia_sydney": "2026-12-07T09:00:34.779151+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "blowering/Federal Government - Geoscience Australia/1_Second_DEM_97278/1_Second_DEM.tif",
+      "custodian": "Geoscience Australia",
+      "size_bytes": 274722,
+      "modified_time_ns": 1796596725990629400,
+      "modified_utc": "2026-12-06T22:38:45.990629+00:00",
+      "modified_australia_sydney": "2026-12-07T09:38:45.990629+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "blowering/Federal Government - Geoscience Australia/1_Second_DEM_Smoothed_97275/1_Second_DEM_Smoothed.tif",
+      "custodian": "Geoscience Australia",
+      "size_bytes": 274805,
+      "modified_time_ns": 1796596734964925000,
+      "modified_utc": "2026-12-06T22:38:54.964925+00:00",
+      "modified_australia_sydney": "2026-12-07T09:38:54.964925+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "blowering/Federal Government - Geoscience Australia/Hydro_Enforced_1_Second_DEM_97276/Hydro_Enforced_1_Second_DEM.tif",
+      "custodian": "Geoscience Australia",
+      "size_bytes": 311865,
+      "modified_time_ns": 1796596743116344700,
+      "modified_utc": "2026-12-06T22:39:03.116345+00:00",
+      "modified_australia_sydney": "2026-12-07T09:39:03.116345+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6106074_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4940834,
+      "modified_time_ns": 1796556220000000000,
+      "modified_utc": "2026-12-06T11:23:40.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:40.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6106076_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4889984,
+      "modified_time_ns": 1796556222000000000,
+      "modified_utc": "2026-12-06T11:23:42.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:42.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6106078_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5066627,
+      "modified_time_ns": 1796556224000000000,
+      "modified_utc": "2026-12-06T11:23:44.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:44.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6106080_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5030561,
+      "modified_time_ns": 1796556224000000000,
+      "modified_utc": "2026-12-06T11:23:44.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:44.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6106082_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4982451,
+      "modified_time_ns": 1796556226000000000,
+      "modified_utc": "2026-12-06T11:23:46.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:46.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6126074_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4782140,
+      "modified_time_ns": 1796556228000000000,
+      "modified_utc": "2026-12-06T11:23:48.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:48.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6126076_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4426770,
+      "modified_time_ns": 1796556232000000000,
+      "modified_utc": "2026-12-06T11:23:52.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:52.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6126078_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 3440702,
+      "modified_time_ns": 1796556232000000000,
+      "modified_utc": "2026-12-06T11:23:52.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:23:52.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6126080_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 2692123,
+      "modified_time_ns": 1796556240000000000,
+      "modified_utc": "2026-12-06T11:24:00.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:00.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6126082_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4669327,
+      "modified_time_ns": 1796556242000000000,
+      "modified_utc": "2026-12-06T11:24:02.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:02.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6146074_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 1922722,
+      "modified_time_ns": 1796556244000000000,
+      "modified_utc": "2026-12-06T11:24:04.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:04.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6146076_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 2051198,
+      "modified_time_ns": 1796556246000000000,
+      "modified_utc": "2026-12-06T11:24:06.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:06.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6146078_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 2249142,
+      "modified_time_ns": 1796556250000000000,
+      "modified_utc": "2026-12-06T11:24:10.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:10.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6146080_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4084187,
+      "modified_time_ns": 1796556252000000000,
+      "modified_utc": "2026-12-06T11:24:12.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:12.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6146082_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5064875,
+      "modified_time_ns": 1796556254000000000,
+      "modified_utc": "2026-12-06T11:24:14.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:14.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6166074_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4910290,
+      "modified_time_ns": 1796556256000000000,
+      "modified_utc": "2026-12-06T11:24:16.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:16.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6166076_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4577107,
+      "modified_time_ns": 1796556258000000000,
+      "modified_utc": "2026-12-06T11:24:18.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:18.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6166078_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4795987,
+      "modified_time_ns": 1796556258000000000,
+      "modified_utc": "2026-12-06T11:24:18.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:18.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6166080_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4903912,
+      "modified_time_ns": 1796556260000000000,
+      "modified_utc": "2026-12-06T11:24:20.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:20.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6166082_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4876826,
+      "modified_time_ns": 1796556262000000000,
+      "modified_utc": "2026-12-06T11:24:22.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:22.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6186074_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4908383,
+      "modified_time_ns": 1796556264000000000,
+      "modified_utc": "2026-12-06T11:24:24.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:24.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6186076_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4883906,
+      "modified_time_ns": 1796556266000000000,
+      "modified_utc": "2026-12-06T11:24:26.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:26.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6186078_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4894421,
+      "modified_time_ns": 1796556266000000000,
+      "modified_utc": "2026-12-06T11:24:26.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:26.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6186080_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4986802,
+      "modified_time_ns": 1796556268000000000,
+      "modified_utc": "2026-12-06T11:24:28.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:28.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/Tumut201702-LID2-AHD_6186082_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4939902,
+      "modified_time_ns": 1796556268000000000,
+      "modified_utc": "2026-12-06T11:24:28.000000+00:00",
+      "modified_australia_sydney": "2026-12-06T22:24:28.000000+11:00",
+      "extraction_date": "2026-12-06"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4357135,
+      "modified_time_ns": 1796594260352012500,
+      "modified_utc": "2026-12-06T21:57:40.352012+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.352012+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4218016,
+      "modified_time_ns": 1796594260814916100,
+      "modified_utc": "2026-12-06T21:57:40.814916+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.814916+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4313328,
+      "modified_time_ns": 1796594261217665300,
+      "modified_utc": "2026-12-06T21:57:41.217665+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.217665+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4686567,
+      "modified_time_ns": 1796594260992307500,
+      "modified_utc": "2026-12-06T21:57:40.992307+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.992307+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4904554,
+      "modified_time_ns": 1796594261148376300,
+      "modified_utc": "2026-12-06T21:57:41.148376+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.148376+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6186044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4944752,
+      "modified_time_ns": 1796594261352277200,
+      "modified_utc": "2026-12-06T21:57:41.352277+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.352277+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4802498,
+      "modified_time_ns": 1796594260391959100,
+      "modified_utc": "2026-12-06T21:57:40.391959+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.391959+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4684610,
+      "modified_time_ns": 1796594260638770800,
+      "modified_utc": "2026-12-06T21:57:40.638771+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.638771+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5005442,
+      "modified_time_ns": 1796594260962324700,
+      "modified_utc": "2026-12-06T21:57:40.962325+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.962325+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4958891,
+      "modified_time_ns": 1796594260602266600,
+      "modified_utc": "2026-12-06T21:57:40.602267+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.602267+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4245854,
+      "modified_time_ns": 1796594261282210200,
+      "modified_utc": "2026-12-06T21:57:41.282210+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.282210+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6206044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4212578,
+      "modified_time_ns": 1796594260250777900,
+      "modified_utc": "2026-12-06T21:57:40.250778+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.250778+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4958698,
+      "modified_time_ns": 1796594260922235500,
+      "modified_utc": "2026-12-06T21:57:40.922235+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.922235+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4945213,
+      "modified_time_ns": 1796594260742255100,
+      "modified_utc": "2026-12-06T21:57:40.742255+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.742255+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4837794,
+      "modified_time_ns": 1796594260421989800,
+      "modified_utc": "2026-12-06T21:57:40.421990+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.421990+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4248631,
+      "modified_time_ns": 1796594261248546300,
+      "modified_utc": "2026-12-06T21:57:41.248546+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.248546+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4810204,
+      "modified_time_ns": 1796594261079578100,
+      "modified_utc": "2026-12-06T21:57:41.079578+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.079578+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6226044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4886601,
+      "modified_time_ns": 1796594260882103200,
+      "modified_utc": "2026-12-06T21:57:40.882103+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.882103+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4971854,
+      "modified_time_ns": 1796594260782032400,
+      "modified_utc": "2026-12-06T21:57:40.782032+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.782032+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5030533,
+      "modified_time_ns": 1796594261042501000,
+      "modified_utc": "2026-12-06T21:57:41.042501+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.042501+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4859387,
+      "modified_time_ns": 1796594260534370900,
+      "modified_utc": "2026-12-06T21:57:40.534371+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.534371+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4715187,
+      "modified_time_ns": 1796594260848525400,
+      "modified_utc": "2026-12-06T21:57:40.848525+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.848525+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5031002,
+      "modified_time_ns": 1796594260712332800,
+      "modified_utc": "2026-12-06T21:57:40.712333+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.712333+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6246044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4823224,
+      "modified_time_ns": 1796594260284803100,
+      "modified_utc": "2026-12-06T21:57:40.284803+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.284803+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5027415,
+      "modified_time_ns": 1796594261315475600,
+      "modified_utc": "2026-12-06T21:57:41.315476+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.315476+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4893482,
+      "modified_time_ns": 1796594260141932600,
+      "modified_utc": "2026-12-06T21:57:40.141932+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.141932+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4820798,
+      "modified_time_ns": 1796594260565625200,
+      "modified_utc": "2026-12-06T21:57:40.565625+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.565625+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4878664,
+      "modified_time_ns": 1796594261187015600,
+      "modified_utc": "2026-12-06T21:57:41.187016+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.187016+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4861501,
+      "modified_time_ns": 1796594260319994400,
+      "modified_utc": "2026-12-06T21:57:40.319994+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.319994+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6266044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4977510,
+      "modified_time_ns": 1796594260182691100,
+      "modified_utc": "2026-12-06T21:57:40.182691+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.182691+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286034_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4968958,
+      "modified_time_ns": 1796594261114664800,
+      "modified_utc": "2026-12-06T21:57:41.114665+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:41.114665+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286036_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5001134,
+      "modified_time_ns": 1796594260217980000,
+      "modified_utc": "2026-12-06T21:57:40.217980+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.217980+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286038_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4948318,
+      "modified_time_ns": 1796594260102288600,
+      "modified_utc": "2026-12-06T21:57:40.102288+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.102288+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286040_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 5008206,
+      "modified_time_ns": 1796594260493115700,
+      "modified_utc": "2026-12-06T21:57:40.493116+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.493116+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286042_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4580289,
+      "modified_time_ns": 1796594260673928000,
+      "modified_utc": "2026-12-06T21:57:40.673928+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.673928+11:00",
+      "extraction_date": "2026-12-07"
+    },
+    {
+      "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/Yarrangobilly201803-LID2-AHD_6286044_55_0002_0002_2m.tif",
+      "custodian": "NSW Spatial Services",
+      "size_bytes": 4678613,
+      "modified_time_ns": 1796594260461970600,
+      "modified_utc": "2026-12-06T21:57:40.461971+00:00",
+      "modified_australia_sydney": "2026-12-07T08:57:40.461971+11:00",
+      "extraction_date": "2026-12-07"
+    }
+  ]
+}

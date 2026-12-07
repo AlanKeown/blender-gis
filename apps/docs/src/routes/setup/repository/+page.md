@@ -70,6 +70,10 @@ Reprojected DEMs, AOIs and export audits live under each demonstration's `derive
 directory. Study renders, comparison PDFs, working Blender scenes, layout templates,
 config snapshots and validation records live in its `results/*-style-study/` directory.
 The combined four-model review is Batlow's `results/shaded-relief-style-studies.pdf`.
+Full-map cartographic editions live in separate `results/cartographic-*-v1/` directories,
+with their own `map.qgz`, `cartographic.blend`, colour masters and `map.pdf`. Their
+combined PDF is Batlow's `results/cartographic-full-maps.pdf` and preserves each map's
+A2 or A1 page size. Model configs record full-map parameters in `[cartographic]`.
 Optimised WebP previews are kept in `apps/docs/static/images/projects/01-shaded-relief/`
 for the documentation; full-resolution outputs remain outside Git.
 

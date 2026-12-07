@@ -1,0 +1,450 @@
+{
+  "checked_on": "2026-12-07",
+  "review": {
+    "status": "passed",
+    "accepted_by": "user",
+    "date": "2026-12-07"
+  },
+  "rendered_maps": {
+    "custodian": "NSW Spatial Services",
+    "licence": "CC BY 3.0 AU",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/au/",
+    "required_copyright_notice": "© Department Finance, Services and Innovation",
+    "map_derivation_date": "2026-12-07",
+    "modifications": [
+      "Horizontal reprojection",
+      "Batlow 2 m infill from resampled 1 m DEM",
+      "Blowering synthetic water-gap fill",
+      "Terrain generalisation and ridge enhancement",
+      "1.5x vertical exaggeration",
+      "Cartographic lighting and colour"
+    ],
+    "metadata_notice": "Licence: Access and Licenses are managed by DFSI Spatial Services, a unit of Department Finance, Services and Innovation. Spatial Services creates and manages intellectual property (IP) for the Crown in right of New South Wales. Acquisition of this data is subject to the customer entering into an appropriate Creative Commons license agreement. To the extent that Creative Commons licensing applies, all data and other material produced by DFSI Spatial Services constitutes Crown copyright. DFSI Spatial Services has applied the Creative Commons Attribution 3.0 Australia Licence. DFSI Spatial Services asserts the right to be attributed as author of the original material in the following manner:© Department Finance, Services and Innovation. Additional terms for the use of DFSI Spatial Services material include that any derived products which are created will be required to clearly mark the date that any extractions from the DFSI Spatial Services Spatial Database occurred. All Intellectual Property (IP) which is owned by DFSI Spatial Services should only be loaded on any external cloud platforms if DFSI Spatial Services' Intellectual Property (IP) remains unchanged, maintained and preserved.",
+    "metadata_files": [
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Tumut201312-LID1-AHD_6006070_55_0002_0002_1m.html",
+        "sha256": "7c03298219fa066fa630499c511c7c79ee648c54847c3fd76205c7e3b4db34b0"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Tumut201312-LID1-AHD_6026070_55_0002_0002_1m.html",
+        "sha256": "b009d44764fa531c4a587dd95506ad9b818f40c66b3bcbec56bba039b9b08b5c"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Tumut201312-LID1-AHD_6046070_55_0002_0002_1m.html",
+        "sha256": "f6aa11c31720b3001472ac27cf85e59c012477c8546d5abfb0856cb0eec14058"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Tumut201312-LID1-AHD_6066070_55_0002_0002_1m.html",
+        "sha256": "1a628953bd27407b6efa13bddf1227765229c363d21e09ff56ece9d9bd273d71"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_5986064_55_0002_0002_1m.html",
+        "sha256": "0bb2a305fb6731b622654d89e9151f0ef11319d9b64b7aded6515a8dee82e229"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_5986066_55_0002_0002_1m.html",
+        "sha256": "5cc4becb2de1cd203a54f24d09b0438b523053291241aa96ad6eba9485cb65e7"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_5986068_55_0002_0002_1m.html",
+        "sha256": "8bd0427fe2c4217a5d57ac1265a7f05907fca1af03e64ef3ccdc5735a6523326"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6006064_55_0002_0002_1m.html",
+        "sha256": "3122cd382e397f058220e6000db60db6e48130e195f3f792a06aab997a4688e1"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6006066_55_0002_0002_1m.html",
+        "sha256": "6a6ca31804f88457a73aa7f04d0c56c63737e4f334a9f4a043bf2f1b8b398b5b"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6006068_55_0002_0002_1m.html",
+        "sha256": "185a5aecab13cad11c99ea0c789362213800aae6ecbc913ee6315f836c50e80b"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6026064_55_0002_0002_1m.html",
+        "sha256": "ca72c815aca997a00d89f8395ed0821502d120bc1b9b349a326164201ad4e1af"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6026066_55_0002_0002_1m.html",
+        "sha256": "ae1453b657633a84c747a70599d3b11fa8df46d0975b8e7b99153c8c17b2d54a"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6026068_55_0002_0002_1m.html",
+        "sha256": "45b4206332b58ff15a7f7b36565f75619a465275945119071074a66520b5152f"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6046064_55_0002_0002_1m.html",
+        "sha256": "dba5066a41b1165afdff3d30ff6b90344e83c58c0cf34d0f8e9a84a4deb79e05"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6046066_55_0002_0002_1m.html",
+        "sha256": "1663edb0a2b280499cc20295569924ce56a74cc74671dc9ad375798c5c082d33"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6046068_55_0002_0002_1m.html",
+        "sha256": "9c6b18435059853bf65ac376d63b0344efd5201a5fd9b4f75d41fda861de62b3"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6066064_55_0002_0002_1m.html",
+        "sha256": "df3e013f8fa01998ba9c04cea9fe433e97683ce6bac2184e45c6562210ad181d"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6066066_55_0002_0002_1m.html",
+        "sha256": "e43da4bd6f8b56e0e85875ff4ca331c1a5e206d49d7b4a856816c88be6a5533b"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6066068_55_0002_0002_1m.html",
+        "sha256": "b821cec76fa9a3971d931f6c849dbeb16e8774da2fc8d69b8880593cf356562e"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6086064_55_0002_0002_1m.html",
+        "sha256": "533f3989bc3103b44f1fbf11b969ca0f3550f31562ef0df1835fcf0f12961e3f"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6086066_55_0002_0002_1m.html",
+        "sha256": "883c5e76b859e8050df7925e0878a4dcb091e26cf00621f6c14fffe49ceab9f8"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/1 Metre/metadata/Yarrangobilly201312-LID1-AHD_6086068_55_0002_0002_1m.html",
+        "sha256": "f6d59041f75e1c5ca49474fbe45a7fafe24c1b7656aa6344824743567fec48b2"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_5986070_55_0002_0002_2m.html",
+        "sha256": "12106c7b7643737c07ffd9d4f301a71b7b9f3efb018c97dbccd8e20badd87d93"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_5986072_55_0002_0002_2m.html",
+        "sha256": "f7d0ce566200d2d34d347e2b5ef1e17cfdf9ed38555bceda18cbcc8c5b2d94ca"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6006070_55_0002_0002_2m.html",
+        "sha256": "d37fe5a72a080689f7f79edb15469d474b590585472c08334d6b920e65b82126"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6006072_55_0002_0002_2m.html",
+        "sha256": "71ba257d0ff35ceedfcdbe06eb86bb3730c8fcd7c2122cb983a2c162b8e58ab6"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6026070_55_0002_0002_2m.html",
+        "sha256": "b5ec2298f5b4bd64fe69387e15a98ebea5ecd6ee41b94549f8f386f603bd92aa"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6026072_55_0002_0002_2m.html",
+        "sha256": "581503522277fcbd6f7c431ef2e03a4eede5871a2c85a5c23ec838e26400e253"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6046070_55_0002_0002_2m.html",
+        "sha256": "a396516c04dec6ea7a120d3a931992a68cf2fe5eec9525bf7599efea8d2351e0"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6046072_55_0002_0002_2m.html",
+        "sha256": "406b50455b9e7ad9d90ca93660c397b4f009b40ea054846c4567e0f08d700da2"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6066070_55_0002_0002_2m.html",
+        "sha256": "3d9476329bc3e5afda64b789bb52e5bfc52f569d1d17451e3ff51460fb7d6351"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6066072_55_0002_0002_2m.html",
+        "sha256": "24d5868d0622d9c3f44606377fee2c5a050559560b2e30218b85eb5b83705cf4"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6086070_55_0002_0002_2m.html",
+        "sha256": "7230823aab1324a0d4133dfbf67ab9929f5bc85934978bc9419670015cb61ec7"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6086072_55_0002_0002_2m.html",
+        "sha256": "f64aff1e14b9c9fbe955817b3d846d4f20352f81d81c3eb6ab6222a9bb25cc70"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_5986062_55_0002_0002_2m.html",
+        "sha256": "22bf277641c2a0a82d8e583837f5af689e2f490257a7157d9e5f09b350181a89"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6006062_55_0002_0002_2m.html",
+        "sha256": "c0409f7d3e7c82faebeb5e5f7092c3c57bcda5098789c783febe8b0718206134"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6026062_55_0002_0002_2m.html",
+        "sha256": "0357ed320825229cf5d5250514e0ae2d794accd58edac0be62c770557ac8e891"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6046062_55_0002_0002_2m.html",
+        "sha256": "5731667f969305d100a79ffbf93e6b24f685f55bf14918b8faccd93fbe4d51ad"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6066062_55_0002_0002_2m.html",
+        "sha256": "c40e4a3ad7a0dd002f54ded50fb59fca9dfdf4fca1ff420c2d6c9e80d460fdfa"
+      },
+      {
+        "path": "batlow/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6086062_55_0002_0002_2m.html",
+        "sha256": "348332396d8a2f4ef09ee2f586ae379066dee6eaf951993b25cc6753a729836c"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6106074_55_0002_0002_2m.html",
+        "sha256": "cf70ac0666cc3aa1fcde22cefb2ebe85ca873b3e221e7e6dfc7816cffde113b2"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6106076_55_0002_0002_2m.html",
+        "sha256": "7e10989613d132751f7ba874b22d711850911b53297b534b5ad4cf8c70e37dfc"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6106078_55_0002_0002_2m.html",
+        "sha256": "22e425936bb410b9931942f70777b125fa6710aa1ec4f5cfcb2e5c0fb3a9a0d7"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6106080_55_0002_0002_2m.html",
+        "sha256": "de5f71c3c7e5a44f004af753f6fb2244e99fdb369d2d456627bb6cf7d23b2ccc"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6106082_55_0002_0002_2m.html",
+        "sha256": "27649b86c4e582b76ec413b0fd997abd14b5261273c559817dadd8b26238bbd4"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6126074_55_0002_0002_2m.html",
+        "sha256": "c54162e7e1fefa6267d1a954a5f91da26f8bd424d83034b0bf39bd656f5f0830"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6126076_55_0002_0002_2m.html",
+        "sha256": "0c04ae33b8b7ad5472e2edbaa088e5d658d9abed35cc70786f07b0e911a0a72c"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6126078_55_0002_0002_2m.html",
+        "sha256": "95e7f7a87aeddd79ecbe1c20c10dc28a3acc5d72fbe3858706ca9b42ee2a3abd"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6126080_55_0002_0002_2m.html",
+        "sha256": "3ba3ba825e3d393c26838b3361218dbb09dd0001bc69481c71cde1dcbeabbc23"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6126082_55_0002_0002_2m.html",
+        "sha256": "21d55ed86b468cf0c978bdb538492dab041ab109a98a44a478d615bc2f47026a"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6146074_55_0002_0002_2m.html",
+        "sha256": "b5272106d462c8e309ce272e0c7867288f4e28f8b1043f06b16b08798830e4e4"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6146076_55_0002_0002_2m.html",
+        "sha256": "b531b243d38971bd7b35a8a111b04c3c65d52e8908e403dc6ba5d5946d6fe0cc"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6146078_55_0002_0002_2m.html",
+        "sha256": "75828fc15eacba260d04a115568c829e42cde81c09513b9b3a0d1dd2489ce884"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6146080_55_0002_0002_2m.html",
+        "sha256": "9269f47ae804b0feb8e770e6a4c36bcc2a0579ee5ac3d337dca522aa798ce189"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6146082_55_0002_0002_2m.html",
+        "sha256": "58b289aa84631985d66eacc969cc5da8a23355e5bc9ccbe465f7f1a8b489d4f3"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6166074_55_0002_0002_2m.html",
+        "sha256": "edeac9be275eca7841136398cfd1fc8ac2ba80e031550c9843d185955211ce73"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6166076_55_0002_0002_2m.html",
+        "sha256": "268f611d4ea2505831277032980ea0c57fcb87e8f73ab6bedb119d4e95847a40"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6166078_55_0002_0002_2m.html",
+        "sha256": "707f597ebb48c54061e2fd496b535e311b970d118648dc1dfa90a81a05e1936a"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6166080_55_0002_0002_2m.html",
+        "sha256": "80a71988a3a19d12a49d19a9fe4f3dc50d138ba1bfa0b9548d6a883b0d9d21ad"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6166082_55_0002_0002_2m.html",
+        "sha256": "c34fa09132ab8fd25435c5e5aadd352637516e6bd056d69db5a571a0bed293d8"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6186074_55_0002_0002_2m.html",
+        "sha256": "3512f48fcc7bbb92c405f9f2db5189f534fd6977194f30ba9bf7c10991b737e2"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6186076_55_0002_0002_2m.html",
+        "sha256": "5b36d5fd575c4df171ee045bb276375cc8ff24e5372d5c38ceeec431e1061811"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6186078_55_0002_0002_2m.html",
+        "sha256": "20098b6775c8d8544bc627445b9159c2e2322eb8fbbb5d24a3366acc7ef892cd"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6186080_55_0002_0002_2m.html",
+        "sha256": "ea74213472e34af2e5fafa594f952ced741e96fde6d954d174c024a5e155494b"
+      },
+      {
+        "path": "blowering/NSW Government - Spatial Services/DEM/2 Metre/metadata/Tumut201702-LID2-AHD_6186082_55_0002_0002_2m.html",
+        "sha256": "8cfd1d51d5d4aa8565df8a09e21886936ea69c76b6d66f7fac2b0f4037b41fbc"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186034_55_0002_0002_2m.html",
+        "sha256": "4db0ae02fda66d76ba97f5d5ddc2a52a9aa27eda5fe8231fa642324bcad0d05e"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186036_55_0002_0002_2m.html",
+        "sha256": "20e5916f39941ecb39dbd547b9e30d8ac9e1620749c2a5cb4d83e827de6cdda6"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186038_55_0002_0002_2m.html",
+        "sha256": "7c7c5661e4933a4a52fbe43e446f221f2b97218cd48df814f55206227ef97715"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186040_55_0002_0002_2m.html",
+        "sha256": "eb717e348b4d0b1682fa72b8003db60ee4a4cec2b0bf5afe36568dbdf6f01fde"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186042_55_0002_0002_2m.html",
+        "sha256": "44b0b16acc038d5a42daca558c2f98e7ac9a416b56e92b472ac221005ca2892f"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6186044_55_0002_0002_2m.html",
+        "sha256": "06908194dd1c86a5c5a9f3dadd5a45e31c12e347bfb3999f5acd5c909e178f57"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206034_55_0002_0002_2m.html",
+        "sha256": "ef458323efb799671dc0276f0a7946e0425d3a72662ae5bf49d01609ba433a06"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206036_55_0002_0002_2m.html",
+        "sha256": "6a85c759e7918aef3a5987f70d44cf9ff42da4cfff1ec534e1ca089ae3e8c4ea"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206038_55_0002_0002_2m.html",
+        "sha256": "e8c40df1b8e199a3e7b7c05ff8209b9f6f9401e88fb5d4958f1aebe6f6faa959"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206040_55_0002_0002_2m.html",
+        "sha256": "cb98e42dd06d215bd6537743f38cdb2a782cd9d0aee911f2a286d2dc9e81fc32"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206042_55_0002_0002_2m.html",
+        "sha256": "0ec28dc35141103f0f9bb2ed6b20a657acc4abbf2d9dcfeac4d1c4b3f018098f"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6206044_55_0002_0002_2m.html",
+        "sha256": "4dbd1bec1e5766e0b84730d5a70e96aeada6755381b9e3cb2f226e012c20cd09"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226034_55_0002_0002_2m.html",
+        "sha256": "63075dbc8da0c7e3f22f584a3fcebaa4211120167b7835cd1f4a27e0f127c04a"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226036_55_0002_0002_2m.html",
+        "sha256": "b28312230416ca3890b42528958c395a3a59aa3ba69c01997bf8110f884c2a78"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226038_55_0002_0002_2m.html",
+        "sha256": "c276813f8284ade2780ba5164920e94e069c3c499216dc4a3b20da6b85ccc950"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226040_55_0002_0002_2m.html",
+        "sha256": "2faf4f1aeee1e4dd93a25b0a842607117affc63e6231b85129044268fe34ada8"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226042_55_0002_0002_2m.html",
+        "sha256": "2aea590581e842bf5ac04251c5032ad0860c1f47e01b0a3243cd04bc8b4f598e"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6226044_55_0002_0002_2m.html",
+        "sha256": "58635a0fc29bc2b25fde5a5aadf71573a19c61b7ccb1a4af34e8c96e42b5a160"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246034_55_0002_0002_2m.html",
+        "sha256": "b1466a44322c8c91f82afb1ed266a897b5f70937aa3396013b93a59eaaea6b0d"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246036_55_0002_0002_2m.html",
+        "sha256": "4f40e9d298cb7a6e083d70d4b24048f2d87c2332f068f15dd7b613d0a4bcb1ec"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246038_55_0002_0002_2m.html",
+        "sha256": "a7f819fd0048ccdf9050954de4ee8f2e813b9fc2bc336501de806459fc1caf7e"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246040_55_0002_0002_2m.html",
+        "sha256": "6cca7294e9912276c4de227a7e58f184d5f197e5822e2deab883f671e3958a61"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246042_55_0002_0002_2m.html",
+        "sha256": "4310330c28a0bf3c92cf49fc3e9f7645b015aaeb58ee53e82c3a76ebc15c7c0a"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6246044_55_0002_0002_2m.html",
+        "sha256": "e9f62ffd021a3882edfdf6045e5c6853c98650e1f61f3e7d888061b0a0db605f"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266034_55_0002_0002_2m.html",
+        "sha256": "e17a5645acb4697ac9b01eeb80f17fe2b6b17a7b6c4fbcdac5e699a52f930afc"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266036_55_0002_0002_2m.html",
+        "sha256": "cf8cc78b9defec5f198b9b7671a5308d1514b7d8e7fd3362e6c00997ab9f1bdf"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266038_55_0002_0002_2m.html",
+        "sha256": "dd1e2ac84654592249d6675669532fd522ad7986cc3595a03764272272f07add"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266040_55_0002_0002_2m.html",
+        "sha256": "149536e06e8dae81d074610f1c18c000b52e3de76963633f071d9c40e2dc5f6b"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266042_55_0002_0002_2m.html",
+        "sha256": "079fb68f79b884045cb00d524fd688b372c14eefa9a7a3f0d12d6d9f8e67f28f"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6266044_55_0002_0002_2m.html",
+        "sha256": "2bef1cc2978aca4d8a8061e1fe37abe3da08792e0048e2ed0937bac3ad6dcd38"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286034_55_0002_0002_2m.html",
+        "sha256": "c093e8c9ad8a6aa22b71d3339422c50b01d1484484d11a6ee37dc1dd6eb5aea8"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286036_55_0002_0002_2m.html",
+        "sha256": "5d944f207268dab4e8fd3e70cb85ac728b956994b95da5e52088aeb7ff903d96"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286038_55_0002_0002_2m.html",
+        "sha256": "cb38ae410f6d5c4fe494e60fd815198fc5954eb8f7a49f3fc217c600662d08ca"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286040_55_0002_0002_2m.html",
+        "sha256": "005f3a3e762f16ae4cbcbbc2737da8e82de4838151da97b8f53538244c0b4e25"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286042_55_0002_0002_2m.html",
+        "sha256": "f4c7ac8d0bf041702002ba00c79db95f7a29fe81a8bc99286ea2fed510f02aa0"
+      },
+      {
+        "path": "lobs-hole/NSW Government - Spatial Services/DEM/2 Metre/metadata/Yarrangobilly201803-LID2-AHD_6286044_55_0002_0002_2m.html",
+        "sha256": "546ea7b9cad16bbf7dd12838e3f02515c578146332c2e1b4c4cd0028077e9c28"
+      }
+    ],
+    "source_database_extraction_dates_by_demonstration": {
+      "batlow": ["2026-12-07"],
+      "lobs-hole": ["2026-12-07"],
+      "blowering": ["2026-12-06"]
+    },
+    "source_extraction_date_evidence": {
+      "property": "Source TIFF filesystem Modified / Date modified",
+      "interpretation": "User confirmed this property supplies the source extraction date",
+      "timezone": "Australia/Sydney",
+      "manifest": "source-extraction-dates.json"
+    }
+  },
+  "ga_comparison_layers": {
+    "used_in_rendered_maps": false,
+    "general_policy_url": "https://www.ga.gov.au/copyright",
+    "general_policy": "CC BY 4.0 International except product-specific notices and third-party material",
+    "attribution_guidance_url": "https://www.ga.gov.au/copyright/copyright-attributing-material-sources-from-geoscience-australias-website",
+    "supplied_product_notice": "Ancillary/NEDF_CClicence_template.rtf names CC BY 3.0 Australia; retain the supplied product notices",
+    "product_metadata_url": "https://pid.geoscience.gov.au/dataset/ga/72759"
+  },
+  "publication_note": "Source extraction dates are taken from each source TIFF filesystem Modified property, as confirmed by the user; exact per-file timestamps are retained in source-extraction-dates.json. Acquisition years and map derivation dates remain separate."
+}

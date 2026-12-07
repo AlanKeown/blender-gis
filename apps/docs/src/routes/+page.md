@@ -13,11 +13,10 @@ checking data with Blender for geometry, light, motion and output.
 
 > **Status**
 >
-> Project **01 Shaded relief is in progress**: Batlow's 2 m A2 baseline map and
-> three-way style studies for both Batlow models, Lobs Hole and Blowering Reservoir
-> are complete. The [project results](/projects/01-shaded-relief/) include previews,
-> output locations and reproducible settings. Refining the hand-drawn style and
-> producing the remaining full-map prints are next. Other projects remain planned.
+> Project **01 Shaded relief is complete**. The user accepted all four full-map
+> outputs on **7 December 2026**; source licence evidence and attribution are recorded.
+> The [results](/projects/01-shaded-relief/) include maps, print PDFs, editable projects
+> and source-specific publication notes. Other projects remain planned.
 
 ## Where to start
 
@@ -31,14 +30,15 @@ checking data with Blender for geometry, light, motion and output.
 
 ## Results gallery
 
-| Project                                                 | Status                                           | Preview                                     |
-| ------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------- |
-| [01 Shaded relief](/projects/01-shaded-relief/)         | In progress — A2 baseline and four style studies | [View results](/projects/01-shaded-relief/) |
-| [02 Terrain diorama](/projects/02-terrain-diorama/)     | Planned                                          | —                                           |
-| [05 OSM city](/projects/05-osm-city/)                   | Planned                                          | —                                           |
-| [09 Flood inundation](/projects/09-flood-inundation/)   | Planned                                          | —                                           |
-| [13 Route fly-through](/projects/13-route-flythrough/)  | Planned                                          | —                                           |
-| [14 LiDAR point cloud](/projects/14-lidar-point-cloud/) | Planned                                          | —                                           |
+| Project                                                 | Status                              | Preview                                     |
+| ------------------------------------------------------- | ----------------------------------- | ------------------------------------------- |
+| [01 Shaded relief](/projects/01-shaded-relief/)         | Complete — reviewed 7 December 2026 | [View results](/projects/01-shaded-relief/) |
+| [02 Terrain diorama](/projects/02-terrain-diorama/)     | Planned                             | —                                           |
+| [05 OSM city](/projects/05-osm-city/)                   | Planned                             | —                                           |
+| [09 Flood inundation](/projects/09-flood-inundation/)   | Planned                             | —                                           |
+| [13 Route fly-through](/projects/13-route-flythrough/)  | Planned                             | —                                           |
+| [14 LiDAR point cloud](/projects/14-lidar-point-cloud/) | Planned                             | —                                           |
 
-Project 01's A3 comparison sheets are available as a four-page review PDF in the
-external working directory; see its project page for paths and print scales.
+Project 01's full-map review PDF contains three A2 pages and one A1 page, printed at
+100% / actual size. The earlier A3 style comparisons remain available separately.
+See its project page for paths, scales and inferred-water limitations.

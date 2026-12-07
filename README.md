@@ -42,8 +42,14 @@ the 2 m DEM, with a 40 cm map frame at 1:25,000. The print scene uses 4 m geomet
 Three-way crop studies now compare detailed relief, generalisation and cartographic
 shading for **both Batlow models, Lobs Hole and Blowering**. Their A3 comparison sheets
 are combined in Batlow's `results/shaded-relief-style-studies.pdf`. The existing A2 map
-is the technical baseline; refinement toward the hand-drawn style and full-map outputs
-for the other models is ongoing.
+is retained as the technical baseline.
+
+**Full-map cartographic refinements are now rendered for all four models.** They use
+finer ridge definition, soft shadow tones, aerial perspective and distinct water colour.
+The combined print PDF is Batlow's `results/cartographic-full-maps.pdf`: three A2 pages
+and one A1 page for Lobs Hole's full 12 km extent. Batlow 1 m is 1:12,500; the other
+full maps are 1:25,000. Print at **100% / actual size**, choosing paper by PDF page size.
+Independent editable QGIS projects and packed Blender scenes accompany each map.
 
 Print the comparison PDF on **A3 landscape at 100% / actual size**. Batlow 1 m uses
 **1:12,500**; the other studies use **1:25,000**. The project page includes previews,
@@ -66,8 +72,15 @@ In an existing clone, run `git submodule update --init` first.
 
 ## Status
 
-Blender demonstration results are **in progress**. The three shaded-relief QGIS projects
+Project 01 is **complete**. The user accepted the full-map visual and print review on
+**7 December 2026**. Source-specific licence evidence and print attribution are recorded:
+the rendered NSW DEMs use **CC BY 3.0 Australia**, while GA's general website policy
+is recorded separately for its comparison data. See the project page for the supplied
+notices and the extraction dates recorded from the source TIFF Modified properties.
+The three shaded-relief QGIS projects
 contain elevation data and hillshade. Batlow's 10 km / 2 m DEM export, Blender scene,
 preview and A2 print map are complete. All four models now have reprojected DEM exports
-and three-way Blender crop studies; final cartographic full-map outputs remain. See the
+and three-way Blender crop studies, plus full-map colour masters and scaled print PDFs.
+Source hashes, extents, lighting, packed scenes and physical print scales were verified.
+See the
 [catalogue](apps/docs/src/routes/projects/+page.md).
