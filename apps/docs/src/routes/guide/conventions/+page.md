@@ -33,12 +33,25 @@ cameras jitter. So:
   scripts, do it yourself.
 - Store the origin, so any export can be transformed back.
 
-## 4. One config per demonstration
+## 4. One config per model
 
-Each demonstration has its own config. All stages of that demonstration read the same
-TOML, whether the script runs in ArcPy, PyQGIS, the WSL geo stack or Blender. Projects
-with multiple demonstrations, such as [shaded relief](/projects/01-shaded-relief/),
-keep separate configs for each AOI and its settings:
+Each model has its own config. All stages for that model read the same TOML, whether
+the script runs in ArcPy, PyQGIS, the WSL geo stack or Blender. A demonstration can
+contain several models with different extents and DEM resolutions, as Batlow does.
+Keep separate configs for each model's AOI, resolution and render settings, and share
+the local origin when the models need to align.
+
+The [shaded-relief demonstration](/projects/01-shaded-relief/) uses these files under
+`pipeline/projects/01-shaded-relief/`:
+
+| Model                     | Config                                 |
+| ------------------------- | -------------------------------------- |
+| Batlow 10 km / 2 m        | `01.1-batlow/config.toml`              |
+| Batlow 5 km / 1 m         | `01.1-batlow/config-1m.toml`           |
+| Lobs Hole / 2 m           | `01.2-lobs-hole/config.toml`           |
+| Blowering Reservoir / 2 m | `01.3-blowering-reservoir/config.toml` |
+
+A minimal model config can record:
 
 ```toml
 # Suggested location: pipeline/projects/01-shaded-relief/01.1-batlow/config.toml
@@ -63,6 +76,12 @@ nodata = -9999
 
 Keep machine-specific paths (data roots, executables) out of Git, e.g. in a git-ignored
 `config/local.toml`. See [Repository](/setup/repository/).
+
+Record source DEM resolution, geometry spacing and any residual bump resolution
+separately. A 2 m input DEM rendered on a 4 m mesh should retain both values in its
+metadata. For style studies, also record the crop extent, generalisation, lighting
+and physical panel size. Keep config snapshots beside the generated outputs so a
+later config edit does not change the record of a completed run.
 
 ## 5. Hand-off formats
 

@@ -8,17 +8,20 @@ Suggested build order: **01 → 05 → 13 → 02 → 09 → 14 → 16**. That se
 
 Project **01 Shaded-relief map** contains three demonstrations: **01.1 Batlow**,
 **01.2 Lobs Hole** and **01.3 Blowering Reservoir**. See its
-[project page](/projects/01-shaded-relief/#Demonstrations) for working directories and
-results for each demonstration.
+[project page](/projects/01-shaded-relief/) for working directories and results.
+Batlow's **10 km / 2 m A2 baseline** and **four three-way crop studies** are complete:
+Batlow 2 m, Batlow 1 m, Lobs Hole and Blowering. Each study compares detailed relief,
+generalisation and cartographic shading. Refinement toward the hand-drawn style and
+the remaining full-map print outputs are ongoing.
 
 ## Terrain & cartography
 
-| #   | Project                                                                  | Showcases                                                                               | Level        | Status  |
-| --- | ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ------------ | ------- |
-| 01  | [Shaded-relief map](/projects/01-shaded-relief/)                         | Cartographic relief rendering; DEM → displacement; orthographic map camera              | Introductory | Planned |
-| 02  | [Terrain diorama with cut-away](/projects/02-terrain-diorama/)           | Draped orthophoto; solid diorama base; geological or hydrological cut-away              | Intermediate | Planned |
-| 03  | [Terrain analysis shading](/projects/03-terrain-analysis-shading/)       | Slope, aspect and height shading in nodes; side-by-side comparison with GIS derivatives | Introductory | Planned |
-| 04  | [3D-printable terrain or catchment tile](/projects/04-3d-print-terrain/) | Mesh preparation for fabrication; scale and exaggeration on a physical object           | Intermediate | Planned |
+| #   | Project                                                                  | Showcases                                                                               | Level        | Status                                           |
+| --- | ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------ |
+| 01  | [Shaded-relief map](/projects/01-shaded-relief/)                         | Cartographic relief rendering; DEM → displacement; orthographic map camera              | Introductory | In progress — A2 baseline and four style studies |
+| 02  | [Terrain diorama with cut-away](/projects/02-terrain-diorama/)           | Draped orthophoto; solid diorama base; geological or hydrological cut-away              | Intermediate | Planned                                          |
+| 03  | [Terrain analysis shading](/projects/03-terrain-analysis-shading/)       | Slope, aspect and height shading in nodes; side-by-side comparison with GIS derivatives | Introductory | Planned                                          |
+| 04  | [3D-printable terrain or catchment tile](/projects/04-3d-print-terrain/) | Mesh preparation for fabrication; scale and exaggeration on a physical object           | Intermediate | Planned                                          |
 
 ## Urban & site
 

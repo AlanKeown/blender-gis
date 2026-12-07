@@ -1,0 +1,55 @@
+[project]
+filename = "01.1-batlow.qgz"
+title = "Batlow / 5 km / 1 m"
+
+[aoi]
+name = "Batlow / 5 km / 1 m"
+source_crs = "EPSG:28355"
+source_bbox = [601500, 6066500, 606500, 6071500]
+source_centre = [604000, 6069000]
+crs = "EPSG:7855"
+width_m = 5000
+height_m = 5000
+
+[raster]
+source = "derived/batlow-1m-source-mosaic.vrt"
+output_directory = "derived/blender-5km-1m"
+resolution_m = 1
+nodata = -9999
+resampling = "bilinear"
+padding_west_south_east_north_m = [450, 450, 450, 450]
+limitations = "Original 1 m acquisition; bilinear horizontal reprojection; 450 m terrain context."
+
+[vertical]
+datum = "AHD71 (source metadata: local geoid model)"
+units = "m"
+exaggeration = 1.5
+
+[blender]
+origin = [604000, 6069000, 0]
+unit_scale = 1.0
+
+[render]
+sun_azimuth_degrees = 315
+sun_elevation_degrees = 30
+preview_resolution = [1024, 1024]
+
+[style_study]
+crop_bbox = [604500, 6070000, 606000, 6071500]
+crs = "EPSG:7855"
+padding_m = 250
+resolution = [1417, 1417]
+mesh_spacing_m = 2
+generalisation_sigma_m = [7.5, 25]
+generalisation_weights = [0.8, 0.2]
+lighting_azimuths_degrees = [285, 315, 345]
+lighting_elevation_degrees = 30
+lighting_mask_smoothing_m = 50
+lighting_selection_strength = 6
+aerial_contrast_range = [0.45, 1.15]
+shadow_strength = 0.65
+paper_tone = 0.975
+panel_width_mm = 120
+scale_denominator = 12500
+output_directory = "batlow-1m-style-study"
+baseline_mode = "render"

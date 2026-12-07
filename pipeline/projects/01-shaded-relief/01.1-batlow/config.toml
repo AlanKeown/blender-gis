@@ -1,0 +1,64 @@
+# Paths are relative to the open Batlow QGIS project's working directory.
+[project]
+filename = "01.1-batlow.qgz"
+
+[aoi]
+name = "Batlow 10 km / 2 m"
+source_crs = "EPSG:28355"
+source_bbox = [599000, 6064000, 609000, 6074000]
+source_centre = [604000, 6069000]
+crs = "EPSG:7855"
+width_m = 10000
+height_m = 10000
+
+[raster]
+source = "derived/batlow-2m-infilled.tif"
+output_directory = "derived/blender-10km-2m"
+resolution_m = 2
+nodata = -9999
+resampling = "bilinear"
+# Northern edge is the source coverage limit; do not invent terrain there.
+padding_west_south_east_north_m = [250, 250, 250, 0]
+
+[vertical]
+datum = "AHD71 (source metadata: local geoid model)"
+units = "m"
+exaggeration = 1.5
+
+[blender]
+# Shared by the future 5 km / 1 m model, also in EPSG:7855.
+origin = [604000, 6069000, 0]
+unit_scale = 1.0
+
+[render]
+sun_azimuth_degrees = 315
+sun_elevation_degrees = 30
+preview_resolution = [1024, 1024]
+
+[print]
+page_mm = [420, 594]
+map_width_mm = 400
+scale_denominator = 25000
+dpi = 300
+resolution = [4724, 4724]
+samples = 128
+mesh_spacing_m = 4
+surface_detail = "2 m residual bump over 4 m geometry"
+
+[style_study]
+crop_bbox = [604500, 6068500, 607500, 6071500]
+crs = "EPSG:7855"
+padding_m = 500
+resolution = [1417, 1417]
+mesh_spacing_m = 4
+generalisation_sigma_m = [15, 50]
+generalisation_weights = [0.8, 0.2]
+lighting_azimuths_degrees = [285, 315, 345]
+lighting_elevation_degrees = 30
+lighting_mask_smoothing_m = 100
+lighting_selection_strength = 6
+aerial_contrast_range = [0.45, 1.15]
+shadow_strength = 0.65
+paper_tone = 0.975
+panel_width_mm = 120
+scale_denominator = 25000

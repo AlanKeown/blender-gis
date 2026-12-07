@@ -34,8 +34,20 @@ three demonstrations with working directories under
 These data and working files live outside the Git repository. The project page records
 the full Windows and WSL paths. Each directory now contains a QGIS project named
 after the directory, using **GDA2020 / MGA zone 55 (EPSG:7855)**. Elevation mosaics and
-hillshade are loaded from the shared `sources/elevation/` directories; Blender renders
-are still planned.
+hillshade are loaded from the shared `sources/elevation/` directories. Batlow's first
+Blender preview and A2 print map are complete: a 10 km orthographic relief rendered from
+the 2 m DEM, with a 40 cm map frame at 1:25,000. The print scene uses 4 m geometry and
+2 m residual surface shading.
+
+Three-way crop studies now compare detailed relief, generalisation and cartographic
+shading for **both Batlow models, Lobs Hole and Blowering**. Their A3 comparison sheets
+are combined in Batlow's `results/shaded-relief-style-studies.pdf`. The existing A2 map
+is the technical baseline; refinement toward the hand-drawn style and full-map outputs
+for the other models is ongoing.
+
+Print the comparison PDF on **A3 landscape at 100% / actual size**. Batlow 1 m uses
+**1:12,500**; the other studies use **1:25,000**. The project page includes previews,
+model extents, output paths, validation results and reproduction instructions.
 
 ## Run the docs site locally
 
@@ -54,6 +66,8 @@ In an existing clone, run `git submodule update --init` first.
 
 ## Status
 
-Blender demonstration results are **planned**. The three shaded-relief QGIS projects
-now contain elevation data and hillshade; AOI selection and Blender exports remain. See the
+Blender demonstration results are **in progress**. The three shaded-relief QGIS projects
+contain elevation data and hillshade. Batlow's 10 km / 2 m DEM export, Blender scene,
+preview and A2 print map are complete. All four models now have reprojected DEM exports
+and three-way Blender crop studies; final cartographic full-map outputs remain. See the
 [catalogue](apps/docs/src/routes/projects/+page.md).

@@ -58,11 +58,20 @@ C:\Projects\GISData\blender-gis\
 Keep data, working GIS/Blender files and full-resolution renders in the corresponding
 demonstration directory. Commit portable scripts and per-demonstration configs under
 `pipeline/projects/01-shaded-relief/`; record machine-specific paths in each clone's
-`config/local.toml`. See the [shaded-relief project](/projects/01-shaded-relief/) for
+`config/local.toml`. Batlow has two model configs: `config.toml` for 10 km / 2 m and
+`config-1m.toml` for 5 km / 1 m. Lobs Hole and Blowering each have their own `config.toml`.
+See the [shaded-relief project](/projects/01-shaded-relief/) for
 the demonstration list and results. Each of these working directories contains a
 same-named `.qgz` project set to **GDA2020 / MGA zone 55 (EPSG:7855)**, plus `raw/`,
 `derived/` and `results/` subdirectories. The QGIS projects use relative data paths;
 keep their data within the corresponding demonstration directory when possible.
+
+Reprojected DEMs, AOIs and export audits live under each demonstration's `derived/`
+directory. Study renders, comparison PDFs, working Blender scenes, layout templates,
+config snapshots and validation records live in its `results/*-style-study/` directory.
+The combined four-model review is Batlow's `results/shaded-relief-style-studies.pdf`.
+Optimised WebP previews are kept in `apps/docs/static/images/projects/01-shaded-relief/`
+for the documentation; full-resolution outputs remain outside Git.
 
 ## Two clones, one remote
 
